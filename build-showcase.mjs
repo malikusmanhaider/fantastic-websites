@@ -19,6 +19,7 @@ const PROJECTS = [
   { folder: 'ORVA', slug: 'orva' },
   { folder: 'SnowBandits', slug: 'snow-bandits' },
   { folder: 'Summit', slug: 'summit' },
+  { folder: 'Sunset', slug: 'sunset' },
   { folder: 'Swirl', slug: 'swirl' },
   { folder: 'Thera', slug: 'thera' },
 ];

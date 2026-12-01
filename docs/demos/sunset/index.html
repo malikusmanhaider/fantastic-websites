@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SUNSET — Welcome to Sunset</title>
+<meta name="description" content="Welcome to Sunset — a cinematic multi-layer beach sunset experience.">
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/back.jpg">
+<link rel="preload" as="image" href="assets/front.png">
+<style>
+  @font-face { font-family: Inter; src: url(assets/fonts/inter.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+  html, body { margin: 0; background: #140b08; color: #fff; }
+  :root { --night: #140b08; --gold: #ffd48a; }
+  * { box-sizing: border-box; }
+  body { font-family: Inter, system-ui, sans-serif; }
+
+  .hero { position: relative; height: 100svh; min-height: 520px; overflow: hidden; isolation: isolate; background: var(--night); }
+  .stage { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); } /* 16:9 cover stage */
+  .world { position: absolute; inset: 0; transform-origin: 50% 60%; }
+
+  .layer { position: absolute; inset: 0; }
+  .back img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; animation: drift 46s ease-in-out infinite alternate; }
+  @keyframes drift { from { transform: scale(1.04) translateX(-1%); } to { transform: scale(1.04) translateX(1%); } }
+  @media (prefers-reduced-motion: reduce) { .back img { animation: none; } }
+
+  .shade { position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(180deg, rgba(20, 11, 8, .28) 0%, transparent 35%, transparent 72%, rgba(16, 12, 8, .55) 100%); }
+
+  .headline { position: absolute; inset: 0; pointer-events: none; z-index: 2; }
+  .word { position: absolute; left: 0; width: 100%; margin: 0; text-align: center; font-weight: 800; letter-spacing: -.04em; line-height: 1; white-space: nowrap;
+    color: rgba(255, 248, 236, .95); text-shadow: 0 8px 40px rgba(30, 12, 4, .45), 0 0 60px rgba(255, 168, 76, .35); }
+  .word span { display: inline-block; }
+
+  /* Couple foreground sitting on the shoreline in front of SUNSET */
+  .front { z-index: 3; display: flex; align-items: flex-end; justify-content: center; pointer-events: none; transform-origin: 50% 100%; }
+  .front img { width: auto; height: 50%; max-width: 82vw; object-fit: contain; display: block;
+    filter: drop-shadow(0 18px 36px rgba(15, 8, 4, .55)); transform: translateY(2%); }
+
+  /* Opening curtain + WELCOME TO SUNSET sequence */
+  .opening { position: absolute; inset: 0; z-index: 6; overflow: hidden; background: var(--night); pointer-events: none; }
+  .opening img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transform-origin: 50% 55%; filter: brightness(.78) saturate(1.1); }
+  .intro-signature { position: absolute; z-index: 1; top: 50%; left: 5%; width: 90%; margin: 0;
+    font-family: Inter, system-ui, sans-serif; font-weight: 700; font-size: clamp(28px, 4.2vw, 62px);
+    line-height: 1.15; letter-spacing: .28em; text-indent: .28em; text-transform: uppercase; text-align: center; color: #fff; pointer-events: none;
+    text-shadow: 0 4px 24px rgba(20, 10, 4, .75), 0 0 40px rgba(255, 175, 85, .35);
+    transform-origin: 50% 50%; opacity: 0; }
+  .intro-welcome { display: block; margin-bottom: 14px; font-size: .34em; font-weight: 300; letter-spacing: .42em; text-indent: .42em; color: #ffe7c2; }
+
+  .doors { position: absolute; inset: 0; z-index: 7; pointer-events: none; }
+  .doors i { position: absolute; top: 0; bottom: 0; width: 50%; background: #261404 url(assets/curtains.jpg) no-repeat; background-size: 200% 100%; }
+  .doors .l { left: 0; background-position: 0 50%; }
+  .doors .r { right: 0; background-position: 100% 50%; }
+
+  .hero.done .opening, .hero.done .doors { display: none; }
+  .hero.intro .word span { opacity: 0; }
+  .hero.intro .front { transform: translateY(70%); }
+
+  @media (max-width: 760px) {
+    .front img { height: 42%; max-width: 86vw; }
+  }
+</style>
+</head>
+<body>
+<section class="hero intro" id="hero" aria-label="Sunset">
+  <div class="stage" id="stage">
+    <div class="world" id="world">
+      <div class="layer back" id="back">
+        <img id="imgBack" src="assets/back.jpg" alt="" aria-hidden="true">
+        <div class="shade" id="shade"></div>
+      </div>
+      <div class="headline" id="headline">
+        <h1 class="word" id="word" aria-label="Sunset"></h1>
+      </div>
+      <div class="layer front" id="front">
+        <img id="imgFront" src="assets/front.png" alt="Couple sitting together watching the sunset over the water">
+      </div>
+    </div>
+  </div>
+
+  <div class="opening" id="opening">
+    <img id="imgAerial" src="assets/back.jpg" alt="" aria-hidden="true">
+    <p class="intro-signature" id="introSignature" aria-hidden="true">
+      <span class="intro-welcome">Welcome to</span>Sunset
+    </p>
+  </div>
+  <div class="doors" id="doors"><i class="l" id="doorL"></i><i class="r" id="doorR"></i></div>
+</section>
+
+<script>
+const $ = id => document.getElementById(id);
+const hero = $('hero'), stage = $('stage'), headline = $('headline'), word = $('word');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const WORD = 'SUNSET';
+for (const ch of WORD) {
+  const s = document.createElement('span');
+  s.textContent = ch;
+  s.setAttribute('aria-hidden', 'true');
+  word.append(s);
+}
+
+const ratio = { w: 4, base: .8638 };
+function measureWord() {
+  const m = document.createElement('div');
+  m.style.cssText = 'position:absolute;visibility:hidden;left:0;top:0;white-space:nowrap;font:800 100px/1 Inter,sans-serif;letter-spacing:-.04em';
+  m.innerHTML = `<span style="display:inline-block">${WORD}</span><i style="display:inline-block;width:0;height:0;vertical-align:baseline"></i>`;
+  document.body.append(m);
+  ratio.w = m.firstChild.getBoundingClientRect().width / 100;
+  ratio.base = m.lastChild.offsetTop / 100;
+  m.remove();
+}
+function layout() {
+  const vw = hero.clientWidth, vh = hero.clientHeight;
+  const sw = Math.max(vw, vh * 16 / 9), sh = sw * 9 / 16;
+  stage.style.width = sw + 'px';
+  stage.style.height = sh + 'px';
+  const portrait = vh > 1.2 * vw;
+  const baseY = (portrait ? .38 : .43) * sh;
+  const fa = .62 * sw / ratio.w, fb = .90 * vw / ratio.w;
+  const F = Math.max(36, Math.min(fa, fb));
+  headline.style.left = (sw - vw) / 2 + 'px';
+  headline.style.width = vw + 'px';
+  word.style.fontSize = F + 'px';
+  word.style.top = (baseY - ratio.base * F) + 'px';
+}
+measureWord();
+layout();
+document.fonts.ready.then(() => { measureWord(); layout(); });
+new ResizeObserver(layout).observe(hero);
+
+const DUR = 7200, anims = [], S = 2400;
+function seq(el, pts) {
+  const kf = [];
+  if (pts[0][0] > 0) kf.push({ offset: 0, ...pts[0][1], easing: 'linear' });
+  for (const [t, props, easing] of pts) kf.push({ offset: t / DUR, ...props, easing: easing || 'linear' });
+  if (pts.at(-1)[0] < DUR) kf.push({ offset: 1, ...pts.at(-1)[1] });
+  const a = el.animate(kf, { duration: DUR, fill: 'both' });
+  a.pause(); a.currentTime = 0; anims.push(a);
+}
+const ty = v => ({ transform: `translateY(${v})` });
+const sc = (s, y) => ({ transform: `translateY(${y}) scale(${s})` });
+const EASE_TEXT = 'cubic-bezier(.2,.65,.3,1)';
+
+// 1. Curtains part from the centre
+seq($('doorL'), [[20, { transform: 'translateX(0)' }, 'cubic-bezier(.1,.2,.8,1)'], [1250, { transform: 'translateX(-101%)' }]]);
+seq($('doorR'), [[20, { transform: 'translateX(0)' }, 'cubic-bezier(.4,.6,.9,1)'], [1350, { transform: 'translateX(101%)' }]]);
+
+// 2. "WELCOME TO SUNSET" appears behind the curtains
+seq($('introSignature'), [
+  [260, { opacity: 0, clipPath: 'inset(0 100% 0 0)', transform: 'translateY(-44%) scale(.92)' }, 'cubic-bezier(.16,1,.3,1)'],
+  [1250, { opacity: 1, clipPath: 'inset(-25% -10% -25% -10%)', transform: 'translateY(-50%) scale(1)' }],
+  [1850, { opacity: 1, clipPath: 'inset(-25% -10% -25% -10%)', transform: 'translateY(-50%) scale(1)' }, 'ease-in-out'],
+  [2350, { opacity: 0, clipPath: 'inset(-25% -10% -25% -10%)', transform: 'translateY(-56%) scale(1.04)' }]
+]);
+
+// 3. Opening sunset pushes in and dissolves into the couple scene
+seq($('imgAerial'), [[20, sc(1.25, '0%'), 'cubic-bezier(.4,0,.35,1)'], [2800, sc(1.0, '0%')]]);
+seq($('opening'), [[1600, { opacity: 1 }, 'cubic-bezier(.45,0,.55,1)'], [S + 300, { opacity: 0 }]]);
+seq($('world'), [[20, sc(1.22, '2%'), 'cubic-bezier(.3,0,.3,1)'], [S + 900, sc(1, '0%')]]);
+
+// 4. Giant SUNSET text + couple rising into view in the foreground
+[...word.children].forEach((s, i) => seq(s, [
+  [S + i * 55, { opacity: 0, transform: 'translateY(.16em)' }, EASE_TEXT],
+  [S + 750 + i * 55, { opacity: 1, transform: 'translateY(0)' }]
+]));
+seq(headline, [[S + 500, ty('6%'), 'cubic-bezier(.3,0,.4,1)'], [S + 2300, ty('0')]]);
+seq($('front'), [[S + 800, ty('70%'), 'cubic-bezier(.2,.55,.2,1)'], [S + 3600, ty('0')]]);
+
+function finish() { anims.forEach(a => a.cancel()); hero.classList.remove('intro'); hero.classList.add('done'); }
+let t0 = 0;
+function tick(now) {
+  const e = Math.min(now - t0, DUR);
+  anims.forEach(a => { a.currentTime = e; });
+  if (e >= DUR) finish(); else requestAnimationFrame(tick);
+}
+function start() {
+  if (t0) return;
+  if (reduce) { finish(); t0 = 1; return; }
+  t0 = performance.now(); requestAnimationFrame(tick);
+}
+const loaded = el => new Promise(r => {
+  if (el.complete && el.naturalWidth) r();
+  else { el.addEventListener('load', r, { once: true }); el.addEventListener('error', r, { once: true }); }
+});
+Promise.all([
+  ...['imgBack', 'imgFront', 'imgAerial'].map(id => loaded($(id))),
+  document.fonts.load('700 46px Inter').catch(() => [])
+]).then(() => setTimeout(start, 120));
+setTimeout(start, 4000);
+</script>
+</body>
+</html>
