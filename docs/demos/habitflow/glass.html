@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#04121b">
+  <meta name="description" content="A little intention goes a long way. HabitFlow, redesigned with PrettySites.">
+  <title>HabitFlow — Liquid Glass</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23182938'/%3E%3Cpath d='M12 11h6a9 9 0 0 1 0 18h-6z' fill='%23fff7e7'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./third.css">
+  <script type="module" src="./third.mjs"></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to your habits</a>
+  <div id="app"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="habit-dialog" aria-labelledby="dialog-title">
+    <span class="border-trail" aria-hidden="true"><i></i></span><form id="habit-form">
+      <div class="dialog-head"><span class="eyebrow">MAKE ROOM FOR SOMETHING GOOD</span><button type="button" data-action="close-dialog" aria-label="Close">×</button></div>
+      <h2 id="dialog-title">A new little ritual.</h2>
+      <p>Keep it small enough to show up again tomorrow.</p>
+      <label>Habit name<input name="name" maxlength="60" required placeholder="Read a little every day" autocomplete="off"></label>
+      <label>Your daily goal<input name="goal" maxlength="32" required placeholder="10 pages" autocomplete="off"></label>
+      <label>Category<select name="category"><option value="mind">Mind</option><option value="body">Body</option><option value="focus">Focus</option><option value="care">Self-care</option></select></label>
+      <div class="dialog-actions"><button type="button" class="quiet-button" data-action="close-dialog">Cancel</button><button class="primary-button" type="submit">Create habit <span>↗</span></button></div>
+    </form>
+  </dialog>
+  <dialog id="confirm-dialog" aria-labelledby="confirm-title">
+    <form method="dialog"><h2 id="confirm-title">Start fresh?</h2><p>This replaces the habits and check-ins on this device with the original sample data.</p><div class="dialog-actions"><button value="cancel" class="quiet-button">Keep my habits</button><button value="reset" class="primary-button">Reset demo</button></div></form>
+  </dialog>
+</body>
+</html>
+

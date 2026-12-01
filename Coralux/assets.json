@@ -1,0 +1,39 @@
+[
+  {
+    "file": "assets/back.webp",
+    "url": "https://media.prettysites.io/products/coralux-midnight/v1/assets/back-061eb3ef02bb.webp",
+    "bytes": 126892,
+    "sha256": "061eb3ef02bbfde4ba484103ef13d713ce816b041fcb9ef3d3517862a7fd3d29"
+  },
+  {
+    "file": "assets/mid.webp",
+    "url": "https://media.prettysites.io/products/coralux-midnight/v1/assets/mid-276a1d843e15.webp",
+    "bytes": 418950,
+    "sha256": "276a1d843e151137f07740eda6a490c6dd1cdf0ab6cfb0800704cd93ecc1ca63"
+  },
+  {
+    "file": "assets/front.webp",
+    "url": "https://media.prettysites.io/products/coralux-midnight/v1/assets/front-40989aff18f8.webp",
+    "bytes": 462108,
+    "sha256": "40989aff18f8a3f5c137b550dfbf0bba51196b18f4936ab76563a0303ea5ca0d"
+  },
+  {
+    "file": "assets/aerial.webp",
+    "url": "https://media.prettysites.io/products/coralux-midnight/v1/assets/aerial-a3e1bbc50f81.webp",
+    "bytes": 369218,
+    "sha256": "a3e1bbc50f8107010e9198f22b0a40d388013bcb437eb092b0436afb3f8d8c07"
+  },
+  {
+    "file": "assets/curtains.webp",
+    "url": "https://media.prettysites.io/products/coralux-midnight/v1/assets/curtains-4ac05e927136.webp",
+    "bytes": 285250,
+    "sha256": "4ac05e92713605623362c35c368546c339edccf75c7c1902e28147565bee82e0"
+  },
+  {
+    "file": "assets/fonts/inter.woff2",
+    "url": "https://media.prettysites.io/products/coralux-midnight/v1/assets/fonts/inter-3100e775e861.woff2",
+    "bytes": 48256,
+    "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
+  }
+]
+

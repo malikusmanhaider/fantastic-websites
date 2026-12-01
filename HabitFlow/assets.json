@@ -1,0 +1,27 @@
+[
+  {
+    "file": "public/light-background.jpg",
+    "url": "https://media.prettysites.io/products/habitflow/v1/light-background.jpg",
+    "bytes": 321525,
+    "sha256": "828e9ec1c530f94a0d7b95daf60b3f71b68373c52f68e6c6466567f851241cae"
+  },
+  {
+    "file": "public/light-background.mp4",
+    "url": "https://media.prettysites.io/products/habitflow/v1/light-background.mp4",
+    "bytes": 44327930,
+    "sha256": "bb5d71e4e25a7dc7292970a284b274b04a08e3c9451b12dcd0930221a1485dfe"
+  },
+  {
+    "file": "public/glass-background.webp",
+    "url": "https://media.prettysites.io/products/habitflow/v1/glass-background.webp",
+    "bytes": 18188,
+    "sha256": "80f697a42b1cdf35996df0dafd0cf83262cc50b2ebc0b6d2faf2417c1291b751"
+  },
+  {
+    "file": "public/glass-fallback.mp4",
+    "url": "https://media.prettysites.io/products/habitflow/v1/glass-fallback.mp4",
+    "bytes": 561249,
+    "sha256": "7f4be265131f4a89ab40d4764e36f07eec50a9adc2e8203fdebf249e49d7f79e"
+  }
+]
+

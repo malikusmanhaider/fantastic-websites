@@ -1,0 +1,626 @@
+[
+  {
+    "file": "public/fonts/InstrumentSerif-OFL.txt",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/fonts/InstrumentSerif-OFL.txt",
+    "bytes": 4405,
+    "sha256": "129ed7618959716959f2941fdd5b49e0ad6e6c1d78726761786a00253d865521"
+  },
+  {
+    "file": "public/fonts/WorkSans-Medium.woff2",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/fonts/WorkSans-Medium.woff2",
+    "bytes": 68548,
+    "sha256": "49ce970aab7d4c946f0d2102a63b398b65ca03745d4046d524a9d3d139466556"
+  },
+  {
+    "file": "public/fonts/WorkSans-OFL.txt",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/fonts/WorkSans-OFL.txt",
+    "bytes": 4396,
+    "sha256": "5d1f43cc13ea8f920ae222abb894d6badb820de837c901e5a482aed10b7c2586"
+  },
+  {
+    "file": "public/fonts/WorkSans-Regular.woff2",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/fonts/WorkSans-Regular.woff2",
+    "bytes": 63660,
+    "sha256": "0e5432ee72940dc2024d694547097e563a1f0579fa42da906b639aad180d423d"
+  },
+  {
+    "file": "public/fonts/instrument-serif-italic.woff2",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/fonts/instrument-serif-italic.woff2",
+    "bytes": 22128,
+    "sha256": "5a51946dfffa82972bc98745359c46761515641fda557c25116459a9f83da4a7"
+  },
+  {
+    "file": "public/fonts/instrument-serif.woff2",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/fonts/instrument-serif.woff2",
+    "bytes": 21032,
+    "sha256": "5eb09b5ac0e28b67c2f041c8ba6d244604ca0c0980d65912ab2d47fed84ddc31"
+  },
+  {
+    "file": "public/media/about-portrait.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/about-portrait.webp",
+    "bytes": 215840,
+    "sha256": "ddab17bacffdcf89df12b3aae223d9203134b360968203cea174474303c221cb"
+  },
+  {
+    "file": "public/media/arcteryx-fieldwork-angle.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/arcteryx-fieldwork-angle.webp",
+    "bytes": 34764,
+    "sha256": "fc353dbf0f944f0e1923ad2c75d492fddb286cb4bc1b144ea6bd273b5244e422"
+  },
+  {
+    "file": "public/media/arcteryx-fieldwork-cover.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/arcteryx-fieldwork-cover.webp",
+    "bytes": 17374,
+    "sha256": "578544260f46f46def85fe24cd3b5464a1e0eec324062e7a71b35c46e9709eff"
+  },
+  {
+    "file": "public/media/arcteryx-fieldwork-detail.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/arcteryx-fieldwork-detail.webp",
+    "bytes": 150346,
+    "sha256": "dbea8879a7fee97302adc4bfeede18be7ec5b8d567698b5aa290480064e198b3"
+  },
+  {
+    "file": "public/media/arcteryx-fieldwork-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/arcteryx-fieldwork-front.webp",
+    "bytes": 36000,
+    "sha256": "b8c29b2c4eff31c58a1e4c83fdd0d258202fa30447841b548c6fe703a563f8e6"
+  },
+  {
+    "file": "public/media/arcteryx-fieldwork-side.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/arcteryx-fieldwork-side.webp",
+    "bytes": 34558,
+    "sha256": "e3164b2ec961c22c6d32dae85a816c4d83affd60efb46f0b2a2a0c347a9d6153"
+  },
+  {
+    "file": "public/media/bottega-groundwork-angle.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/bottega-groundwork-angle.webp",
+    "bytes": 54162,
+    "sha256": "ea0390e343b293936a7b125db8a08b34cb71788abb3253dbab898a0e45c8a20f"
+  },
+  {
+    "file": "public/media/bottega-groundwork-cover.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/bottega-groundwork-cover.webp",
+    "bytes": 13394,
+    "sha256": "a6ea7fe6cefb4bf42feff8c62ec9fd69d800e21e1fd6972fcacc0a58f9386a02"
+  },
+  {
+    "file": "public/media/bottega-groundwork-detail.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/bottega-groundwork-detail.webp",
+    "bytes": 201272,
+    "sha256": "2f29d72710f9fdde7c963a7f6765f7d7f66a9ea63dc4de6d23f01c7da3097405"
+  },
+  {
+    "file": "public/media/bottega-groundwork-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/bottega-groundwork-front.webp",
+    "bytes": 31466,
+    "sha256": "bf32fe477175caf347c1345901b55264086173bc256d95c91ca1d811a1fae2ac"
+  },
+  {
+    "file": "public/media/bottega-groundwork-side.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/bottega-groundwork-side.webp",
+    "bytes": 42792,
+    "sha256": "2c9668478662aa7710627a5b78f2166acb227e4d0b7449e74f7bce9824f71a85"
+  },
+  {
+    "file": "public/media/carhartt-night-shift-angle.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/carhartt-night-shift-angle.webp",
+    "bytes": 55892,
+    "sha256": "cc8f9dd5e45f5ed2a4e86b7216306e7c0c653157556f6c275dd6e214e92eefc7"
+  },
+  {
+    "file": "public/media/carhartt-night-shift-cover.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/carhartt-night-shift-cover.webp",
+    "bytes": 25768,
+    "sha256": "12c31e715ecfd0c995e22b94133c4bed5ce3e8ea447771fcd5f02d1d27610d61"
+  },
+  {
+    "file": "public/media/carhartt-night-shift-detail.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/carhartt-night-shift-detail.webp",
+    "bytes": 218522,
+    "sha256": "eb37fe1668b51c64fe30b0aeca708a250c13392d6f84f83d3a08e03828846078"
+  },
+  {
+    "file": "public/media/carhartt-night-shift-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/carhartt-night-shift-front.webp",
+    "bytes": 62020,
+    "sha256": "0c7ba9b3d3d8e237abc19890dc272278db3018bf084ed294ba045de1096e0cf9"
+  },
+  {
+    "file": "public/media/carhartt-night-shift-side.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/carhartt-night-shift-side.webp",
+    "bytes": 70192,
+    "sha256": "f96b3eb2bf947b5020cba512ff2ec9a28b44c45cc3fa71d033e506b8d09bb3b4"
+  },
+  {
+    "file": "public/media/diesel-drift-angle.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/diesel-drift-angle.webp",
+    "bytes": 90494,
+    "sha256": "4fca5208bb7b5cdc96d20d5bd9c63b3c117bc0b74ec9a28703a3028bd9217c20"
+  },
+  {
+    "file": "public/media/diesel-drift-cover.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/diesel-drift-cover.webp",
+    "bytes": 28388,
+    "sha256": "c605c23ee1649a2780ee4f985764dcad2e56f7e26695cfc388292ae82456838f"
+  },
+  {
+    "file": "public/media/diesel-drift-detail.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/diesel-drift-detail.webp",
+    "bytes": 438512,
+    "sha256": "11b3dbffc70f8aff15054715cea6429ac88739694ebb40a2b6cae07a3d536f0a"
+  },
+  {
+    "file": "public/media/diesel-drift-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/diesel-drift-front.webp",
+    "bytes": 69380,
+    "sha256": "38c4c01b89498be42fa9687a1cd0c78c5d6fc2e10a8fe13b2438d79493316605"
+  },
+  {
+    "file": "public/media/diesel-drift-side.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/diesel-drift-side.webp",
+    "bytes": 79884,
+    "sha256": "8b290e88205eb1c0a19f7e255e6e976c4a1464d77cc57244b26468d7d8402957"
+  },
+  {
+    "file": "public/media/entrance/arcteryx-fieldwork-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/entrance/arcteryx-fieldwork-front.webp",
+    "bytes": 56762,
+    "sha256": "4ec27eb642cf7f7cd27664dc14655704968ee2c7495b5de8a06dd72f9510e6cb"
+  },
+  {
+    "file": "public/media/entrance/bottega-groundwork-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/entrance/bottega-groundwork-front.webp",
+    "bytes": 53302,
+    "sha256": "7874998cd236e4a0b92c01b11b64650564df41a6944823d0b8e903271dbe262a"
+  },
+  {
+    "file": "public/media/entrance/carhartt-night-shift-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/entrance/carhartt-night-shift-front.webp",
+    "bytes": 77162,
+    "sha256": "0f3a28b23679f3b0456878f10801e2859d2f16215cd502aaf1d6d81f78a4318c"
+  },
+  {
+    "file": "public/media/entrance/diesel-drift-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/entrance/diesel-drift-front.webp",
+    "bytes": 83604,
+    "sha256": "3aeaf8ffb80f8e86efc715d822d31ac429cd41c4be23b1332ceb3b9b62257366"
+  },
+  {
+    "file": "public/media/entrance/loewe-pool-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/entrance/loewe-pool-front.webp",
+    "bytes": 20846,
+    "sha256": "64b9f8c68fa2138ba5160319c15666c4f5436f67dd5a3aed4df7aab1689dc62f"
+  },
+  {
+    "file": "public/media/entrance/lv-cinder-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/entrance/lv-cinder-front.webp",
+    "bytes": 20970,
+    "sha256": "95a3f71f483da9f4b3a0b5dc6ad3f038d6ff13e7d47c36754a8e403efc8c1ed8"
+  },
+  {
+    "file": "public/media/entrance/new-balance-nightwalk-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/entrance/new-balance-nightwalk-front.webp",
+    "bytes": 114378,
+    "sha256": "7f54208591479bd0f888b97a4a088b7b5c09c8310941127d67124f0d7fc21b57"
+  },
+  {
+    "file": "public/media/entrance/nike-switchback-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/entrance/nike-switchback-front.webp",
+    "bytes": 128058,
+    "sha256": "226889cd4b235db77fafd8759f8ffafd5f65d9f9bfb591de09ef6cc84d3dcae2"
+  },
+  {
+    "file": "public/media/entrance/oakley-tidal-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/entrance/oakley-tidal-front.webp",
+    "bytes": 33872,
+    "sha256": "21a1c3fa9c842f1593302a26c85dd5cd7f820310b6527d80433f456a8e46becd"
+  },
+  {
+    "file": "public/media/entrance/patagonia-splice-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/entrance/patagonia-splice-front.webp",
+    "bytes": 105840,
+    "sha256": "e054aed8e715fb3f007b44f2bc7e9e4811b7029fc3c278d86cf72c5bf86c426e"
+  },
+  {
+    "file": "public/media/entrance/prada-orbit-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/entrance/prada-orbit-front.webp",
+    "bytes": 52584,
+    "sha256": "124d0e112d328d8acaed6f083189a442b2e038bce3754d242863c29e744e7cc1"
+  },
+  {
+    "file": "public/media/entrance/prada-traccia-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/entrance/prada-traccia-front.webp",
+    "bytes": 24062,
+    "sha256": "34ed2c2adcd1dcf24e5a7028cf5f74593194e1eb285faeb23a233aaff6e7a6ea"
+  },
+  {
+    "file": "public/media/entrance/ralph-lauren-touchline-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/entrance/ralph-lauren-touchline-front.webp",
+    "bytes": 77388,
+    "sha256": "4d7dcee22bae3b9a01e6654dad732f1df42215e993c622a13aec1150f9593c41"
+  },
+  {
+    "file": "public/media/entrance/stone-island-kiln-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/entrance/stone-island-kiln-front.webp",
+    "bytes": 98264,
+    "sha256": "9b4cae2528f08e41730b18dd3b54a3a96bef1ba54d7f0ef796600d1154d79d9a"
+  },
+  {
+    "file": "public/media/entrance/stussy-pit-crew-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/entrance/stussy-pit-crew-front.webp",
+    "bytes": 76666,
+    "sha256": "1b8760180bad35ddc0df8ce5664581b6d57a831c047aa408e64cc41fb1626235"
+  },
+  {
+    "file": "public/media/entrance/supreme-service-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/entrance/supreme-service-front.webp",
+    "bytes": 63822,
+    "sha256": "0627eedc21c8be5a1e10ad13ddd7bdb6a7f3d9ea76dbb37cecc3ee88ef771ba9"
+  },
+  {
+    "file": "public/media/loewe-pool-angle.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/loewe-pool-angle.webp",
+    "bytes": 19438,
+    "sha256": "ec8ff2dfb8dddff78c9be6b46786e0054bcb36f8142a787debba191d92240dc0"
+  },
+  {
+    "file": "public/media/loewe-pool-cover.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/loewe-pool-cover.webp",
+    "bytes": 11488,
+    "sha256": "1a1c522fc18fe8248ea0a40775176b288342f50b4aa5e56ad58f6d5b1c19c0c2"
+  },
+  {
+    "file": "public/media/loewe-pool-detail.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/loewe-pool-detail.webp",
+    "bytes": 34134,
+    "sha256": "4784fe94794590d69e21a84ceddf914cfc3d0fda472a304a8daba9889e853ff0"
+  },
+  {
+    "file": "public/media/loewe-pool-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/loewe-pool-front.webp",
+    "bytes": 11842,
+    "sha256": "42aca1c43b75011a25e85df29ffcb8f8c0102483c136a906ff8b730fef4d1952"
+  },
+  {
+    "file": "public/media/loewe-pool-side.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/loewe-pool-side.webp",
+    "bytes": 13538,
+    "sha256": "e930adea9e01ed080c9d98bd53acb81cb86c80a4ad1f8c0f91aabe6b2059b256"
+  },
+  {
+    "file": "public/media/lv-cinder-angle.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/lv-cinder-angle.webp",
+    "bytes": 17474,
+    "sha256": "82f8e657e9c08b5a543dd62e9f6ae5a98498c49a8bf8c60d1fc91f01619b0021"
+  },
+  {
+    "file": "public/media/lv-cinder-cover.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/lv-cinder-cover.webp",
+    "bytes": 11678,
+    "sha256": "b5c099a86091c68e438bb3f0dd1e9d26b6f3f5b658a90257b86a82158c2e8f42"
+  },
+  {
+    "file": "public/media/lv-cinder-detail.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/lv-cinder-detail.webp",
+    "bytes": 42000,
+    "sha256": "4ecc6442d0218d713a4eee4046f73ba00afb80d7855c720ad6328da4cf62b206"
+  },
+  {
+    "file": "public/media/lv-cinder-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/lv-cinder-front.webp",
+    "bytes": 11738,
+    "sha256": "01137a3d1fad50f841b60b5e4f104cc3caca9a808e8c49fed3e04442b8ff25ca"
+  },
+  {
+    "file": "public/media/lv-cinder-side.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/lv-cinder-side.webp",
+    "bytes": 13018,
+    "sha256": "da654984a6f45b3af63b4d440a2878891f3044bc5c9a79bede9efe291114379e"
+  },
+  {
+    "file": "public/media/new-balance-nightwalk-angle.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/new-balance-nightwalk-angle.webp",
+    "bytes": 68326,
+    "sha256": "fc03a5335c8bbe133cc09bb81ddfef2308622dd34cf4d2028cf7e7b5527eac89"
+  },
+  {
+    "file": "public/media/new-balance-nightwalk-cover.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/new-balance-nightwalk-cover.webp",
+    "bytes": 38654,
+    "sha256": "e6f9ca44c4ee1cce420237a1cfdd6b965d7bf4da64e63711ae3e04e61a453ac4"
+  },
+  {
+    "file": "public/media/new-balance-nightwalk-detail.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/new-balance-nightwalk-detail.webp",
+    "bytes": 241486,
+    "sha256": "406492cb324f87578c7eb0380c3cada3268fc5bb097016aaf965b5320d068e4a"
+  },
+  {
+    "file": "public/media/new-balance-nightwalk-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/new-balance-nightwalk-front.webp",
+    "bytes": 93716,
+    "sha256": "088d0e3e170e6485517b03cbb8fced6658d4ce488b4e50bd3b99fc618fe4e397"
+  },
+  {
+    "file": "public/media/new-balance-nightwalk-side.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/new-balance-nightwalk-side.webp",
+    "bytes": 52460,
+    "sha256": "8593f178bf4dd2411d838e812e4459c726c2822d13ec124d6bdea8e8cf2398a6"
+  },
+  {
+    "file": "public/media/nike-switchback-angle.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/nike-switchback-angle.webp",
+    "bytes": 81390,
+    "sha256": "2bcb9861c1360666e017adfee42980c05cffb8daf9838abfafca152dd51611c0"
+  },
+  {
+    "file": "public/media/nike-switchback-cover.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/nike-switchback-cover.webp",
+    "bytes": 42520,
+    "sha256": "72d25fe0fbff0369070e7739b5cd2c3749f4ab3ec9c723a986d7bd871f3814fa"
+  },
+  {
+    "file": "public/media/nike-switchback-detail.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/nike-switchback-detail.webp",
+    "bytes": 278164,
+    "sha256": "b56d34404a1d3886df3ec9a5ef8385102b2bc6d38a85bd87aff1c9642ae204a2"
+  },
+  {
+    "file": "public/media/nike-switchback-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/nike-switchback-front.webp",
+    "bytes": 103702,
+    "sha256": "90abdbd06f3b1e99c5031553b04f5e8a3838f8a9a8a61b4b5539858215b5ef0d"
+  },
+  {
+    "file": "public/media/nike-switchback-side.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/nike-switchback-side.webp",
+    "bytes": 61610,
+    "sha256": "aa8b5ee312708717c2656598da0231ae05f78186e809df458e055448be16497a"
+  },
+  {
+    "file": "public/media/nova-underground.png",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/nova-underground.png",
+    "bytes": 27698,
+    "sha256": "319b242612d2d3193354fd96ac5beba1bafce94d399b4980909d239c036cbadd"
+  },
+  {
+    "file": "public/media/oakley-tidal-angle.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/oakley-tidal-angle.webp",
+    "bytes": 27966,
+    "sha256": "cfcb14e80d46db0d56dce443eb877983297ceffd025570fb5fd068a1c45f2286"
+  },
+  {
+    "file": "public/media/oakley-tidal-cover.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/oakley-tidal-cover.webp",
+    "bytes": 19594,
+    "sha256": "13fd91e47e75652e9ba202d5d7b6ee363deee871befb70c1fd5470f210964493"
+  },
+  {
+    "file": "public/media/oakley-tidal-detail.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/oakley-tidal-detail.webp",
+    "bytes": 45790,
+    "sha256": "c366a578d5fc3fe464f46d1b758b8b1c5122d51558213ba47103d7457de7aed9"
+  },
+  {
+    "file": "public/media/oakley-tidal-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/oakley-tidal-front.webp",
+    "bytes": 19004,
+    "sha256": "16fad65646f6b57086e6d9b0a1e10d279aeac6b3473df114dd212f8144d6a1af"
+  },
+  {
+    "file": "public/media/oakley-tidal-side.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/oakley-tidal-side.webp",
+    "bytes": 20166,
+    "sha256": "5df53eabda6c89139dfe60bcbaf953cb61dc8c47e102ef1d2ac74659abbbc4cd"
+  },
+  {
+    "file": "public/media/patagonia-splice-angle.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/patagonia-splice-angle.webp",
+    "bytes": 94738,
+    "sha256": "48b751727b254979df969d0941df3ba9e18b17bb7eb6115256a29786e42b5f6a"
+  },
+  {
+    "file": "public/media/patagonia-splice-cover.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/patagonia-splice-cover.webp",
+    "bytes": 35062,
+    "sha256": "3e3ad9e703985640eb97a7f9dca86079e39725c18af3e1e2c82b7760cfb531e6"
+  },
+  {
+    "file": "public/media/patagonia-splice-detail.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/patagonia-splice-detail.webp",
+    "bytes": 216792,
+    "sha256": "9aedae8202962f958198b112d678eafa717c61e15b9c10e0a90c22bc72381dcc"
+  },
+  {
+    "file": "public/media/patagonia-splice-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/patagonia-splice-front.webp",
+    "bytes": 89878,
+    "sha256": "6dbf262a7bb159ce09f27bbd5eb295092b4e887aebbd8c0aa904ccb3f02ec385"
+  },
+  {
+    "file": "public/media/patagonia-splice-side.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/patagonia-splice-side.webp",
+    "bytes": 96882,
+    "sha256": "e29b40b8bff970dff0bd91007e2ee15a73d960c99a24ce73a99e310e6d233554"
+  },
+  {
+    "file": "public/media/prada-orbit-angle.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/prada-orbit-angle.webp",
+    "bytes": 38192,
+    "sha256": "fb396cdc492e1351f8fba8aa26ef45ccabcd39b43c097f8a62365d691deafb47"
+  },
+  {
+    "file": "public/media/prada-orbit-cover.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/prada-orbit-cover.webp",
+    "bytes": 13934,
+    "sha256": "c79eb4e16a55eac2930d2e5d3ca0711d31ce0fb7dff5a908bd706f88d157c648"
+  },
+  {
+    "file": "public/media/prada-orbit-detail.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/prada-orbit-detail.webp",
+    "bytes": 232208,
+    "sha256": "7ca5a877c67a5652108b6a611e98c2a84b34b2728098f42a5fc46d14b1e0692a"
+  },
+  {
+    "file": "public/media/prada-orbit-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/prada-orbit-front.webp",
+    "bytes": 35778,
+    "sha256": "c1763f077d9e43d7dd5055e728a552c2721cf5a630a736d8b779e7b4b23d5cd8"
+  },
+  {
+    "file": "public/media/prada-orbit-side.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/prada-orbit-side.webp",
+    "bytes": 37976,
+    "sha256": "c237b987e67970e586cf8cc10bffbedb56733aaacdd880c5d22e01ca6d9c159f"
+  },
+  {
+    "file": "public/media/prada-traccia-angle.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/prada-traccia-angle.webp",
+    "bytes": 21616,
+    "sha256": "fe286df4ecb77c9697df2f8947c9ad21de0b733bf81dd7d94ed0aa7d0fd858e5"
+  },
+  {
+    "file": "public/media/prada-traccia-cover.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/prada-traccia-cover.webp",
+    "bytes": 12560,
+    "sha256": "241e020f8b3307b073951a5dc474ae0a9171b1414b2ae255ed9df74d7192a30a"
+  },
+  {
+    "file": "public/media/prada-traccia-detail.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/prada-traccia-detail.webp",
+    "bytes": 46888,
+    "sha256": "936a84f1e0cb561dd9725c7fe3fb574a5e5a49158c31cef9125934529a475a2c"
+  },
+  {
+    "file": "public/media/prada-traccia-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/prada-traccia-front.webp",
+    "bytes": 12648,
+    "sha256": "18bd28b4db44a16aaf6bf01bf7d08ee6087a414951136373d07cc8ac8dae8797"
+  },
+  {
+    "file": "public/media/prada-traccia-side.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/prada-traccia-side.webp",
+    "bytes": 14776,
+    "sha256": "dc489a6e2845bb246050b4a41aa6f9948beb53a18447528a3bdda16cfbf96a7b"
+  },
+  {
+    "file": "public/media/ralph-lauren-touchline-angle.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/ralph-lauren-touchline-angle.webp",
+    "bytes": 52634,
+    "sha256": "a645f09bf7d2988a88bc7c4bd44fee3dbbad94d46fe41e516625eee5339028ae"
+  },
+  {
+    "file": "public/media/ralph-lauren-touchline-cover.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/ralph-lauren-touchline-cover.webp",
+    "bytes": 23544,
+    "sha256": "6fbc64ae4ca53db19997bd1afdfae547c7bbb0214dc2f432e62127fea32b3c11"
+  },
+  {
+    "file": "public/media/ralph-lauren-touchline-detail.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/ralph-lauren-touchline-detail.webp",
+    "bytes": 230798,
+    "sha256": "cd568824a273173de6766f6a2c341f7b7a3efae23edb54611fc31ba80131ba6f"
+  },
+  {
+    "file": "public/media/ralph-lauren-touchline-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/ralph-lauren-touchline-front.webp",
+    "bytes": 52662,
+    "sha256": "43413c880dadd6dbf22e404b0257d71ad6b6a6ae19e62e09bd4b6ac54ba3937b"
+  },
+  {
+    "file": "public/media/ralph-lauren-touchline-side.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/ralph-lauren-touchline-side.webp",
+    "bytes": 60930,
+    "sha256": "2a71db0bfc15fdaa63f7d08307be465e0ef9af62c07e1ec4a3f65df09ce4fa96"
+  },
+  {
+    "file": "public/media/stone-island-kiln-angle.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/stone-island-kiln-angle.webp",
+    "bytes": 76852,
+    "sha256": "73c3fbe3c267afec31c2d522cc1a8b2b72fe080340d4c002c1830ebc6c7b4cc0"
+  },
+  {
+    "file": "public/media/stone-island-kiln-cover.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/stone-island-kiln-cover.webp",
+    "bytes": 30696,
+    "sha256": "5a85dbf16d0f754c8ee0e4a83cc9eecc64e6db06bfcc52b6d7f955d16b440271"
+  },
+  {
+    "file": "public/media/stone-island-kiln-detail.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/stone-island-kiln-detail.webp",
+    "bytes": 285510,
+    "sha256": "d44af433f28ee2468a429f437db27fefcd503c2e1528685f580dcf9885e283b7"
+  },
+  {
+    "file": "public/media/stone-island-kiln-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/stone-island-kiln-front.webp",
+    "bytes": 76456,
+    "sha256": "025bf6c895d57829135979838bef7ff94dd44b72aa869f72067d83dcbe9e626f"
+  },
+  {
+    "file": "public/media/stone-island-kiln-side.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/stone-island-kiln-side.webp",
+    "bytes": 72990,
+    "sha256": "c2a8fcbfa8f3e29f8070b1c94a8865e3ee6e440b622a1839499c681b65b95569"
+  },
+  {
+    "file": "public/media/stussy-pit-crew-angle.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/stussy-pit-crew-angle.webp",
+    "bytes": 54990,
+    "sha256": "a83a051f546f5ba8254df2170620626407fb54a925376c7102ee152222eff21f"
+  },
+  {
+    "file": "public/media/stussy-pit-crew-cover.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/stussy-pit-crew-cover.webp",
+    "bytes": 22050,
+    "sha256": "58f51823b1cece481d47061b628ec3675db7848a4cfc5df07d84a3ac854594ae"
+  },
+  {
+    "file": "public/media/stussy-pit-crew-detail.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/stussy-pit-crew-detail.webp",
+    "bytes": 222912,
+    "sha256": "1fc73d198697e9c7e4e29b38b49d74c5df21c9b3fe3f0afb5e93dc722abb9adf"
+  },
+  {
+    "file": "public/media/stussy-pit-crew-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/stussy-pit-crew-front.webp",
+    "bytes": 56362,
+    "sha256": "5f2ce3866c69061d401924b7e8213f5ce0e547732dad1c382c5a3c39f47063f9"
+  },
+  {
+    "file": "public/media/stussy-pit-crew-side.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/stussy-pit-crew-side.webp",
+    "bytes": 79036,
+    "sha256": "ea22b61873fef5f243b0b31830f48bde6ee7066af1424aacbdceb00bc8f59adf"
+  },
+  {
+    "file": "public/media/supreme-service-angle.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/supreme-service-angle.webp",
+    "bytes": 60650,
+    "sha256": "4c05485e181eb99fa1a8a303a05ddeec82e10e946e3988fb188d5c0279d586ae"
+  },
+  {
+    "file": "public/media/supreme-service-cover.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/supreme-service-cover.webp",
+    "bytes": 20148,
+    "sha256": "7aa39945bc14b6031a7bb997024c8445f2d6112dcd041eef38ee4526583b120e"
+  },
+  {
+    "file": "public/media/supreme-service-detail.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/supreme-service-detail.webp",
+    "bytes": 315390,
+    "sha256": "c2015e73e63947cbc9e0322012d0973c96d5af47c1b98ec089e089b9f4cb772f"
+  },
+  {
+    "file": "public/media/supreme-service-front.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/supreme-service-front.webp",
+    "bytes": 48100,
+    "sha256": "2ec27bf78da8689c721a82e65924435338232d143cb1aedfe3cb32d260602afd"
+  },
+  {
+    "file": "public/media/supreme-service-side.webp",
+    "url": "https://media.prettysites.io/products/nova-underground/v1/assets/media/supreme-service-side.webp",
+    "bytes": 47374,
+    "sha256": "dd656c610be05c25e2d5dfbec051aa9e7186631e6a5f02ca14da4250025b729f"
+  }
+]

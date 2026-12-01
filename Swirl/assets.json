@@ -1,0 +1,128 @@
+[
+  {
+    "file": "assets/bag-empty.webp",
+    "url": "https://media.prettysites.io/products/swirl/v1/assets/bag-empty.webp",
+    "bytes": 48786,
+    "sha256": "550c400941811f815daf5db8e646b3c0e62b40a6c887f55b47f9b0e8d9fe153f"
+  },
+  {
+    "file": "assets/candy/choc-buttons.webp",
+    "url": "https://media.prettysites.io/products/swirl/v1/assets/candy/choc-buttons.webp",
+    "bytes": 37602,
+    "sha256": "86904e2a83ed3b0d898b88eabc3545ec5bc432ef6969e81f39d1e34567ce1829"
+  },
+  {
+    "file": "assets/candy/cola-bottles.webp",
+    "url": "https://media.prettysites.io/products/swirl/v1/assets/candy/cola-bottles.webp",
+    "bytes": 22480,
+    "sha256": "f4c159908bc8bc6bb326e889151a71dd81e0ce26d68d66a995d2999bacb96539"
+  },
+  {
+    "file": "assets/candy/gummy-bears.webp",
+    "url": "https://media.prettysites.io/products/swirl/v1/assets/candy/gummy-bears.webp",
+    "bytes": 15968,
+    "sha256": "f0e913ec6a8f72347753addce8a50eec519171dad4265d667cedd3bfb25d0b1d"
+  },
+  {
+    "file": "assets/candy/jelly-beans.webp",
+    "url": "https://media.prettysites.io/products/swirl/v1/assets/candy/jelly-beans.webp",
+    "bytes": 14672,
+    "sha256": "eafc44a8b14e459449bdff5f46e88aca19b9e2ade947f2899e058b7aec882130"
+  },
+  {
+    "file": "assets/candy/liquorice.webp",
+    "url": "https://media.prettysites.io/products/swirl/v1/assets/candy/liquorice.webp",
+    "bytes": 22000,
+    "sha256": "73e4ea0746c0e67264c7353ade11e89da401257288fd4f1e3c0ce4a229207dc6"
+  },
+  {
+    "file": "assets/candy/lollipop.webp",
+    "url": "https://media.prettysites.io/products/swirl/v1/assets/candy/lollipop.webp",
+    "bytes": 20300,
+    "sha256": "34e8a2907edd267a0d85d2b88702d4ee950a5106cddb48a35855bfe33008cc66"
+  },
+  {
+    "file": "assets/candy/marshmallows.webp",
+    "url": "https://media.prettysites.io/products/swirl/v1/assets/candy/marshmallows.webp",
+    "bytes": 10964,
+    "sha256": "3bb582cb323388816265ba75155a6d019536d7d3ccfe77d4be795fdc32dba050"
+  },
+  {
+    "file": "assets/candy/sour-cherries.webp",
+    "url": "https://media.prettysites.io/products/swirl/v1/assets/candy/sour-cherries.webp",
+    "bytes": 30250,
+    "sha256": "7aa5c43d49c7bc97a1edddad34d8526dbdeb0d788589951e3e1c1aa4882b66a5"
+  },
+  {
+    "file": "assets/candy/sour-worms.webp",
+    "url": "https://media.prettysites.io/products/swirl/v1/assets/candy/sour-worms.webp",
+    "bytes": 24098,
+    "sha256": "23e254cfa8aad8f48a877b04d73b54127a9194c1f3c4d2216bdc4fcd5219f0eb"
+  },
+  {
+    "file": "assets/fonts/inter-3100e775.woff2",
+    "url": "https://media.prettysites.io/products/swirl/v1/assets/fonts/inter-3100e775.woff2",
+    "bytes": 48256,
+    "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
+  },
+  {
+    "file": "assets/fonts/super-dream.ttf",
+    "url": "https://media.prettysites.io/products/swirl/v1/assets/fonts/super-dream.ttf",
+    "bytes": 214252,
+    "sha256": "28a4d2feb2af99bd2efbb53589f9db78be22e93ef084f2cf2885c805c28d0ad1"
+  },
+  {
+    "file": "assets/pieces/choc-buttons.webp",
+    "url": "https://media.prettysites.io/products/swirl/v1/assets/pieces/choc-buttons.webp",
+    "bytes": 27838,
+    "sha256": "63bf63627e4ec00095e6584297f8a252823ce825d58a4d7d8d9dc415107dc764"
+  },
+  {
+    "file": "assets/pieces/cola-bottles.webp",
+    "url": "https://media.prettysites.io/products/swirl/v1/assets/pieces/cola-bottles.webp",
+    "bytes": 21094,
+    "sha256": "09cd2d77647fa3639a541f990df12da69ef4285d74d1db75bb46cbd91712cd09"
+  },
+  {
+    "file": "assets/pieces/gummy-bears.webp",
+    "url": "https://media.prettysites.io/products/swirl/v1/assets/pieces/gummy-bears.webp",
+    "bytes": 18288,
+    "sha256": "a64613b6e28fe7d02ce8bd52f05cd5f0bf059316e00d01a66a74cfedd6e6ec71"
+  },
+  {
+    "file": "assets/pieces/jelly-beans.webp",
+    "url": "https://media.prettysites.io/products/swirl/v1/assets/pieces/jelly-beans.webp",
+    "bytes": 14510,
+    "sha256": "e8134d23b8869e51e65271b74ac66a41277200d562e3a8afccf90e6d6f91824c"
+  },
+  {
+    "file": "assets/pieces/liquorice.webp",
+    "url": "https://media.prettysites.io/products/swirl/v1/assets/pieces/liquorice.webp",
+    "bytes": 18128,
+    "sha256": "5c4ec8936580aa02848459e5880666f578099fb921610a739e545064cefcb568"
+  },
+  {
+    "file": "assets/pieces/lollipop.webp",
+    "url": "https://media.prettysites.io/products/swirl/v1/assets/pieces/lollipop.webp",
+    "bytes": 23086,
+    "sha256": "5f903ea91a40ebadd4098fb8c0c5c12423b70c7c1f16c3618059ad4a4933bb92"
+  },
+  {
+    "file": "assets/pieces/marshmallows.webp",
+    "url": "https://media.prettysites.io/products/swirl/v1/assets/pieces/marshmallows.webp",
+    "bytes": 14756,
+    "sha256": "a6dd57be432e05a53bfc702ebe43f1a7a8004fc99f7da5d4128de11af66b968a"
+  },
+  {
+    "file": "assets/pieces/sour-cherries.webp",
+    "url": "https://media.prettysites.io/products/swirl/v1/assets/pieces/sour-cherries.webp",
+    "bytes": 29482,
+    "sha256": "12ae9e5537504ad4649111f7ca9cb469504b345207aea384833da7010057f5d3"
+  },
+  {
+    "file": "assets/pieces/sour-worms.webp",
+    "url": "https://media.prettysites.io/products/swirl/v1/assets/pieces/sour-worms.webp",
+    "bytes": 23926,
+    "sha256": "8c7ebdc894480dd370e32a984200971bc2a58ed12b7822f705c4e4bf2d83eac2"
+  }
+]

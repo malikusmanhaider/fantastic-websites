@@ -1,0 +1,33 @@
+[
+  {
+    "file": "public/media/INTER-LICENSE.txt",
+    "url": "https://media.prettysites.io/products/fastshot/v1/INTER-LICENSE.txt",
+    "bytes": 4377,
+    "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+  },
+  {
+    "file": "public/media/inter.woff2",
+    "url": "https://media.prettysites.io/products/fastshot/v1/inter.woff2",
+    "bytes": 48256,
+    "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
+  },
+  {
+    "file": "public/media/PIXELIFY-LICENSE.txt",
+    "url": "https://media.prettysites.io/products/fastshot/v1/PIXELIFY-LICENSE.txt",
+    "bytes": 4488,
+    "sha256": "b66ba46f511a851ab09998b5a5a9fdbb102545a3864cb993095e1745996873a7"
+  },
+  {
+    "file": "public/media/pixelify-sans.ttf",
+    "url": "https://media.prettysites.io/products/fastshot/v1/pixelify-sans.ttf",
+    "bytes": 79160,
+    "sha256": "9ba86cd010a4de309d263ceff8e8044092c9db7efda869620cb9ff1c4389e8a5"
+  },
+  {
+    "file": "public/media/THREE-LICENSE.txt",
+    "url": "https://media.prettysites.io/products/fastshot/v1/THREE-LICENSE.txt",
+    "bytes": 1081,
+    "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+  }
+]
+

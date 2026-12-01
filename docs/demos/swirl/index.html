@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Swirl — pick and mix sweets</title>
+<meta name="description" content="Swirl is a pick and mix sweet shop. Spin the swirl, tap a sweet to drop 100 g into your bag.">
+<link rel="icon" href="data:,">
+<style>
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 400; font-display: swap; src: url(assets/fonts/inter-3100e775.woff2) format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 500; font-display: swap; src: url(assets/fonts/inter-3100e775.woff2) format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 600; font-display: swap; src: url(assets/fonts/inter-3100e775.woff2) format("woff2"); }
+</style>
+<style>
+/* Super Dream by fsuarez913 (dafont, free for personal and commercial use; see super-dream-LICENSE.txt) */
+@font-face { font-family: "Super Dream"; src: url(assets/fonts/super-dream.ttf) format("truetype"); font-display: swap; }
+:root {
+  --cream: #fff3e2;
+  --ink: #2a1630;
+  --cherry: #ff2e63;
+  --muted: #7d6a80;
+  --tint: #ffd6e8;
+  --display: "Super Dream", "Arial Rounded MT Bold", "Trebuchet MS", sans-serif;
+  --text: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+html { background: var(--cream); }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 400 17px/1.55 var(--text); -webkit-font-smoothing: antialiased; }
+button { font: inherit; color: inherit; cursor: pointer; }
+img { display: block; max-width: 100%; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+.top { position: fixed; inset: 0 0 auto; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: calc(16px + env(safe-area-inset-top, 0px)) max(22px, env(safe-area-inset-right, 0px)) 16px max(22px, env(safe-area-inset-left, 0px)); }
+.logo { font: 400 40px/1 var(--display); color: var(--cherry); text-decoration: none; }
+.top p { margin: 0; font-weight: 600; font-size: 15px; color: var(--muted); }
+
+/* the swirl */
+#spin { position: relative; height: 340svh; }
+.stage { position: sticky; top: 0; height: 100svh; overflow: hidden; background: radial-gradient(60% 55% at 50% 42%, var(--tint), var(--cream) 70%); }
+.tiles { position: absolute; inset: 0; z-index: 1; }   /* own layer, so every tile passes behind the big word */
+.tile { position: absolute; left: 0; top: 0; width: 100px; height: 100px; padding: 0; border: 0; border-radius: 22%; overflow: hidden; background: #fff;
+  box-shadow: 0 10px 24px rgba(42, 22, 48, .18); will-change: transform, opacity; }
+.tile img { width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.tile:hover, .tile:focus-visible { z-index: 3; }
+.word { position: absolute; z-index: 4; left: 50%; bottom: -.17em; transform: translateX(-50%); margin: 0; pointer-events: none; white-space: nowrap;
+  font: 400 clamp(150px, 31vw, 520px)/1 var(--display); color: var(--cherry); letter-spacing: -.01em; }
+.kicker { position: absolute; z-index: 5; left: max(24px, env(safe-area-inset-left, 0px)); bottom: clamp(150px, 27vw, 450px); margin: 0; max-width: 26ch;
+  font-size: 17px; font-weight: 500; transition: opacity .4s; }
+.kicker b { display: block; font: 400 28px/1.05 var(--display); color: var(--ink); margin-bottom: 6px; }
+.tip { position: absolute; z-index: 6; left: 0; top: 0; pointer-events: none; opacity: 0; transform: translate(-50%, -100%); transition: opacity .15s;
+  padding: 8px 14px; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 600; font-size: 14px; white-space: nowrap; }
+
+/* the bag */
+.bag-btn { position: fixed; z-index: 21; right: max(18px, env(safe-area-inset-right, 0px)); bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  width: clamp(104px, 11vw, 150px); padding: 0; border: 0; border-radius: 14px; background: none; transform-origin: 50% 100%; }
+/* the bag is three layers: the empty bag, the sweets you picked, and the bag again clipped to its front panel,
+   so the sweets sit inside and only their tops show above the zigzag rim */
+.bagbox { position: relative; display: block; filter: drop-shadow(0 12px 18px rgba(42, 22, 48, .25)); }
+.bagbox > img { display: block; width: 100%; height: auto; }
+.bagbox .front { position: absolute; inset: 0; clip-path: polygon(0 10%, 6% 10%, 20% 13%, 50% 14%, 80% 13%, 94% 10%, 100% 10%, 100% 100%, 0 100%); }
+.pile { position: absolute; inset: 0; }
+.pile img { position: absolute; width: 40%; height: auto; transform: translate(-50%, -50%) rotate(var(--r)); filter: drop-shadow(0 3px 4px rgba(42, 22, 48, .25)); }
+.pile img.drop { animation: drop .45s cubic-bezier(.3, 1.4, .5, 1); }
+@keyframes drop { from { transform: translate(-50%, -170%) rotate(calc(var(--r) - 40deg)); } }
+.bag-btn b { position: absolute; left: 50%; bottom: 9%; transform: translateX(-50%); min-width: 34px; height: 34px; padding: 0 8px; border-radius: 17px; background: var(--ink); color: #fff;
+  display: grid; place-items: center; font: 600 15px/1 var(--text); }
+.bag-btn.wobble { animation: wobble .55s cubic-bezier(.3, 1.6, .5, 1); }
+@keyframes wobble { 0% { transform: scale(1) } 30% { transform: scale(1.12, .9) rotate(-4deg) } 60% { transform: scale(.95, 1.06) rotate(3deg) } 100% { transform: none } }
+.flyer { position: fixed; z-index: 22; left: 0; top: 0; pointer-events: none; }
+.flyer img { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 8px 10px rgba(42, 22, 48, .25)); }   /* the sweet itself flies, without its square */
+
+.scrim { position: fixed; inset: 0; z-index: 30; background: rgba(42, 22, 48, .25); opacity: 0; pointer-events: none; transition: opacity .35s; }
+.scrim.on { opacity: 1; pointer-events: auto; }
+.drawer { position: fixed; z-index: 31; top: 0; right: 0; height: 100%; width: min(430px, 100%); background: #fff; overflow-y: auto;
+  padding: calc(22px + env(safe-area-inset-top, 0px)) max(26px, env(safe-area-inset-right, 0px)) calc(28px + env(safe-area-inset-bottom, 0px)) 26px;
+  transform: translateX(104%); transition: transform .5s cubic-bezier(.2, .8, .2, 1); }
+.drawer.on { transform: none; }
+.x { float: right; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(42, 22, 48, .2); background: none; font-size: 22px; line-height: 1; }
+.drawer h2 { margin: 6px 0 4px; font: 400 44px/1 var(--display); color: var(--cherry); }
+.drawer > p { margin: 0 0 18px; color: var(--muted); }
+.drawer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.drawer li { display: grid; grid-template-columns: 52px 1fr auto; gap: 14px; align-items: center; }
+.drawer li img { width: 52px; height: 52px; border-radius: 22%; object-fit: cover; }
+.drawer li b { display: block; font-weight: 600; }
+.drawer li small { color: var(--muted); font-size: 14px; }
+.qty { display: flex; align-items: center; gap: 4px; }
+.qty button { width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(42, 22, 48, .2); background: none; font-size: 18px; line-height: 1; }
+.total { display: flex; justify-content: space-between; margin: 22px 0 16px; padding-top: 16px; border-top: 1px solid rgba(42, 22, 48, .15); font-weight: 600; }
+.cta { width: 100%; min-height: 54px; border: 0; border-radius: 999px; background: var(--cherry); color: #fff; font-weight: 600; font-size: 17px; }
+.note { min-height: 1.5em; margin: 12px 0 0; font-size: 14px; color: var(--muted); }
+.empty { color: var(--muted); }
+
+
+@media (max-width: 700px) {
+  .logo { font-size: 34px; }
+  .top p { display: none; }
+  .kicker { bottom: auto; top: calc(78px + env(safe-area-inset-top, 0px)); font-size: 15px; }
+  .kicker b { font-size: 24px; }
+  .bag-btn { width: 58px; top: calc(10px + env(safe-area-inset-top, 0px)); bottom: auto; }
+  .bag-btn b { left: -34px; bottom: auto; top: 40%; transform: none; min-width: 30px; height: 30px; font-size: 13px; }
+  .drawer { top: auto; bottom: 0; height: auto; max-height: 86svh; width: 100%; border-radius: 22px 22px 0 0; transform: translateY(104%); }
+}
+@media (prefers-reduced-motion: reduce) { .drawer, .bag-btn.wobble { transition: none; animation: none; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#spin" aria-label="Swirl, back to the top">Swirl</a>
+  <p>Pick and mix · 100 g at a time</p>
+</header>
+
+<main>
+  <section id="spin" aria-label="The swirl of sweets">
+    <div class="stage" id="stage">
+      <div class="tiles" id="tiles"></div>
+      <p class="kicker" id="kicker"><b>Pick and mix</b>Scroll to spin the swirl. Tap a sweet to drop 100 g in your bag.</p>
+      <h1 class="word" id="word" aria-label="Swirl sweet shop">Swirl</h1>
+      <div class="tip" id="tip" aria-hidden="true"></div>
+    </div>
+  </section>
+</main>
+
+<button class="bag-btn" id="bagBtn" type="button" aria-controls="drawer" aria-label="Open your bag, 0 grams">
+  <span class="bagbox"><img src="assets/bag-empty.webp" alt="" width="520" height="768"><span class="pile" id="pile"></span><img class="front" src="assets/bag-empty.webp" alt="" width="520" height="768"></span><b id="count">0 g</b>
+</button>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Your bag" aria-hidden="true">
+  <button class="x" type="button" id="close" aria-label="Close">×</button>
+  <h2>Your mix</h2>
+  <p>Every tap adds 100 g. Mix as much as you like.</p>
+  <ul id="items"></ul>
+  <div class="total"><span id="weight">0 g</span><span id="sum">€0.00</span></div>
+  <button class="cta" id="checkout" type="button">Checkout</button>
+  <p class="note" id="note" role="status"></p>
+</aside>
+
+<script>
+const SWEETS = [
+  { id: 'gummy-bears',  name: 'Gummy bears',      price: 2.2, tint: '#ffc2dc' },
+  { id: 'sour-worms',   name: 'Sour worms',       price: 2.4, tint: '#dcf7a8' },
+  { id: 'lollipop',     name: 'Rainbow lollipop', price: 1.8, tint: '#bfe6ff' },
+  { id: 'liquorice',    name: 'Liquorice wheels', price: 2.6, tint: '#ffd2a8' },
+  { id: 'jelly-beans',  name: 'Jelly beans',      price: 2.3, tint: '#fff0a0' },
+  { id: 'marshmallows', name: 'Marshmallows',     price: 1.9, tint: '#e6d2ff' },
+  { id: 'choc-buttons', name: 'Sprinkle buttons', price: 2.8, tint: '#b8efe6' },
+  { id: 'cola-bottles', name: 'Cola bottles',     price: 2.2, tint: '#ffc9bd' },
+  { id: 'sour-cherries', name: 'Sour cherries',   price: 2.5, tint: '#c8f5d8' },
+];
+const img = s => `assets/candy/${s.id}.webp`;
+const piece = s => `assets/pieces/${s.id}.webp`;
+const $ = id => document.getElementById(id);
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const eur = n => '€' + n.toFixed(2);
+
+/* ---------- the spiral ---------- */
+// N tiles sit at evenly spaced points t on an Archimedean spiral of LOOPS turns (t = 1 at the rim, 0 at the centre).
+// The whole row flows inwards: by itself, slowly, and much faster while you scroll.
+const N = 58, LOOPS = 3;
+const tiles = [];
+$('tiles').innerHTML = Array.from({ length: N }, (_, k) => { const s = SWEETS[k % SWEETS.length];
+  return `<button class="tile" type="button" data-s="${k % SWEETS.length}" aria-label="Add 100 g of ${s.name}, ${eur(s.price)}"><img src="${img(s)}" alt="" width="320" height="320"></button>`; }).join('');
+document.querySelectorAll('.tile').forEach((el, k) => tiles.push({ el, k }));
+
+let flow = 0, lastScroll = scrollY, boost = 0, hover = null, W = innerWidth, Hh = innerHeight;
+addEventListener('resize', () => { W = innerWidth; Hh = innerHeight; });
+addEventListener('scroll', () => { boost += (scrollY - lastScroll) * .0011; lastScroll = scrollY; $('kicker').style.opacity = scrollY > innerHeight * .25 ? 0 : 1; }, { passive: true });
+
+let last = performance.now();
+function frame(now) {
+  const dt = Math.min(.05, (now - last) / 1000); last = now;
+  // the scroll push decays smoothly; the idle drift keeps going unless motion is reduced
+  const push = boost * Math.min(1, dt * 6); boost -= push;
+  flow += push + (reduce ? 0 : dt * .012) * (hover ? .15 : 1);
+  const phone = W < 700;
+  const cx = W / 2, cy = Hh * (phone ? .53 : .42);
+  const rMax = Math.min(W * (phone ? .5 : .44), Hh * (phone ? .42 : .52)), rMin = rMax * .05;
+  const big = Math.max(phone ? 52 : 76, Math.min(132, rMax * .22));
+  for (const t of tiles) {
+    let u = ((t.k / N - flow) % 1 + 1) % 1;                 // 1 = rim, 0 = centre
+    const ang = u * LOOPS * Math.PI * 2 + flow * 2.2;
+    const r = rMin + (rMax - rMin) * u;
+    const size = big * (.28 + .72 * u);
+    const x = cx + Math.cos(ang) * r, y = cy + Math.sin(ang) * r;
+    const fade = Math.min(1, u / .12) * Math.min(1, (1 - u) / .05);  // dissolve into the centre, appear at the rim
+    const hov = hover === t.el ? 1.45 : 1;
+    t.el.style.width = t.el.style.height = size + 'px';
+    t.el.style.transform = `translate(${x - size / 2}px, ${y - size / 2}px) rotate(${Math.sin(t.k * 1.7) * 9}deg) scale(${hov})`;
+    t.el.style.opacity = fade;
+    t.el.style.zIndex = Math.round(u * 100) + (hov > 1 ? 200 : 0);
+    if (hover === t.el) {   // keep the label inside the screen
+      const half = $('tip').offsetWidth / 2 + 10, tx = Math.max(half, Math.min(W - half, x));
+      $('tip').style.transform = `translate(${tx}px, ${y - size * .78}px) translate(-50%, -100%)`;
+    }
+  }
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+$('tiles').addEventListener('pointerover', e => {
+  const el = e.target.closest('.tile'); if (!el) return;
+  hover = el; const s = SWEETS[+el.dataset.s];
+  $('tip').textContent = `${s.name} · ${eur(s.price)} / 100 g`; $('tip').style.opacity = 1;
+  $('stage').style.setProperty('--tint', s.tint);
+});
+$('tiles').addEventListener('pointerout', e => { if (e.target.closest('.tile') === hover) { hover = null; $('tip').style.opacity = 0; } });
+$('tiles').addEventListener('focusin', e => { const el = e.target.closest('.tile'); if (el) { hover = el; const s = SWEETS[+el.dataset.s]; $('tip').textContent = `${s.name} · ${eur(s.price)} / 100 g`; $('tip').style.opacity = 1; } });
+$('tiles').addEventListener('focusout', () => { hover = null; $('tip').style.opacity = 0; });
+
+/* ---------- the bag ---------- */
+const mix = new Map();   // sweet index -> grams
+const order = [];        // every 100 g in the order it went in, so the bag fills with what you picked
+// the pile: three spots per layer, each layer a little higher, until the sweets heap above the rim
+function renderPile(animateLast) {
+  const shown = order.slice(-15);
+  $('pile').innerHTML = shown.map((i, n) => {
+    const layer = Math.floor(n / 3), col = n % 3;
+    const x = [30, 70, 50][col] + Math.sin(n * 2.3) * 6, y = 15 - layer * 4.5 - (col === 2 ? 2 : 0);
+    return `<img src="${piece(SWEETS[i])}" alt="" style="left:${x}%;top:${y}%;--r:${Math.round(Math.sin(n * 1.9) * 28)}deg"${animateLast && n === shown.length - 1 ? ' class="drop"' : ''}>`;
+  }).join('');
+}
+function renderBag() {
+  const grams = [...mix.values()].reduce((a, b) => a + b, 0);
+  const total = [...mix].reduce((a, [i, g]) => a + SWEETS[i].price * g / 100, 0);
+  $('count').textContent = grams >= 1000 ? (grams / 1000).toFixed(1) + ' kg' : grams + ' g';
+  $('bagBtn').setAttribute('aria-label', `Open your bag, ${grams} grams`);
+  $('items').innerHTML = mix.size ? [...mix].map(([i, g]) => { const s = SWEETS[i];
+    return `<li><img src="${img(s)}" alt=""><span><b>${s.name}</b><small>${g} g · ${eur(s.price * g / 100)}</small></span><span class="qty"><button type="button" data-d="${i}" aria-label="100 g less ${s.name}">−</button><button type="button" data-a="${i}" aria-label="100 g more ${s.name}">+</button></span></li>`; }).join('')
+    : '<li class="empty">Your bag is empty. Tap a sweet in the swirl.</li>';
+  $('weight').textContent = grams + ' g'; $('sum').textContent = eur(total); $('note').textContent = '';
+}
+function add(i, from) {
+  mix.set(i, (mix.get(i) || 0) + 100); order.push(i);
+  const bag = $('bagBtn');
+  const done = () => { renderBag(); renderPile(true); bag.classList.remove('wobble'); void bag.offsetWidth; bag.classList.add('wobble'); };
+  if (!from || reduce) return done();
+  // a copy of the tile arcs into the bag
+  const a = from.getBoundingClientRect(), b = bag.getBoundingClientRect();
+  const fly = document.createElement('div'); fly.className = 'flyer';
+  fly.style.width = fly.style.height = a.width + 'px'; fly.innerHTML = `<img src="${piece(SWEETS[i])}" alt="">`;
+  document.body.append(fly);
+  const x0 = a.left, y0 = a.top, x1 = b.left + b.width / 2 - a.width * .25, y1 = b.top + b.height * .25;
+  const peak = Math.min(y0, y1) - 160;
+  fly.animate([
+    { transform: `translate(${x0}px, ${y0}px) scale(1) rotate(0deg)` },
+    { transform: `translate(${(x0 + x1) / 2}px, ${peak}px) scale(.85) rotate(160deg)`, offset: .45 },
+    { transform: `translate(${x1}px, ${y1}px) scale(.35) rotate(320deg)`, opacity: .9 },
+  ], { duration: 720, easing: 'cubic-bezier(.4, 0, .6, 1)' }).onfinish = () => { fly.remove(); done(); };
+}
+$('tiles').addEventListener('click', e => { const el = e.target.closest('.tile'); if (el) add(+el.dataset.s, el); });
+$('items').addEventListener('click', e => {
+  const a = e.target.dataset.a, d = e.target.dataset.d;
+  if (a != null) { mix.set(+a, mix.get(+a) + 100); order.push(+a); }
+  if (d != null) { const g = mix.get(+d) - 100; g > 0 ? mix.set(+d, g) : mix.delete(+d); order.splice(order.lastIndexOf(+d), 1); }
+  if (a != null || d != null) { renderBag(); renderPile(a != null); }
+});
+let opener = null;
+const open = () => { opener = document.activeElement; $('drawer').classList.add('on'); $('drawer').setAttribute('aria-hidden', 'false'); $('scrim').classList.add('on'); $('close').focus({ preventScroll: true }); };
+const close = () => { $('drawer').classList.remove('on'); $('drawer').setAttribute('aria-hidden', 'true'); $('scrim').classList.remove('on'); opener?.focus?.({ preventScroll: true }); };
+$('bagBtn').addEventListener('click', open);
+$('close').addEventListener('click', close);
+$('scrim').addEventListener('click', close);
+addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+$('checkout').addEventListener('click', () => { $('note').textContent = mix.size ? 'This is a demo shop, so nothing is charged or sent.' : 'Your bag is empty.'; });
+renderBag();
+</script>
+</body>
+</html>

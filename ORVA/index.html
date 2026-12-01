@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ORVA — Six worlds</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="/vendor/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="/vendor/ionicons/ionicons.js"></script>
+</head>
+<body id="top">
+  <div class="world-background" aria-hidden="true"></div>
+  <header class="rest-head"><a href="#top" class="brand"><img src="/mark.svg" alt="" width="38" height="38">ORVA <span>Worlds beyond</span></a><p class="rest-tag">Six worlds · One way to explore</p></header>
+  <p class="rest-hint"><span class="rest-glyph" aria-hidden="true">✳</span> Explore the worlds</p>
+  <button class="menu-toggle-btn" aria-label="Open navigation" aria-controls="navigation" aria-expanded="false"><span class="hamburger-bar"></span><span class="hamburger-bar"></span></button>
+  <div class="menu-overlay" id="navigation" role="dialog" aria-modal="true" aria-label="Navigation" aria-hidden="true" inert>
+    <div class="menu-bg"></div>
+    <div class="menu-overlay-nav">
+      <button class="close-btn" aria-label="Close navigation"><span class="close-btn-bar"></span><span class="close-btn-bar"></span></button>
+      <div class="menu-overlay-items overlay-wordmark"><img src="/mark.svg" alt="" width="26" height="26"><span>ORVA</span></div>
+    </div>
+    <nav class="circular-menu" aria-label="Main navigation">
+      <button class="joystick" aria-label="Drag to highlight a section, or use arrow keys">
+        <ion-icon name="grid-sharp" class="center-icon center-main"></ion-icon><ion-icon name="chevron-up-sharp" class="center-icon center-up"></ion-icon><ion-icon name="chevron-down-sharp" class="center-icon center-down"></ion-icon><ion-icon name="chevron-back-sharp" class="center-icon center-left"></ion-icon><ion-icon name="chevron-forward-sharp" class="center-icon center-right"></ion-icon>
+      </button>
+    </nav>
+    <footer class="menu-overlay-footer"><p>ORVA · An exploration of imagined worlds</p><div class="menu-overlay-items"><span class="world-status" aria-live="polite">01 / Verdant</span><span>Select a world to explore</span></div></footer>
+  </div>
+  <div class="selection" role="status" aria-live="polite">Verdant</div>
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coralux — Own The Midnight</title>
+<meta name="description" content="Coralux: oceanfront penthouses above a coast that never sleeps. Own the midnight.">
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/back.webp">
+<style>
+  @font-face { font-family: Inter; src: url(assets/fonts/inter.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+  html, body { margin: 0; background: #120A24; color: #fff; }
+  :root { --u: 1px; --night: #120A24; --ink: #1B0F2E; --coral: #FF9C8A; }
+  * { box-sizing: border-box; }
+  body { font-family: Inter, system-ui, sans-serif; }
+
+  .hero { position: relative; height: 100svh; min-height: 520px; overflow: hidden; isolation: isolate; background: var(--night); }
+  .stage { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }   /* 16:9, always covers the hero; sized in JS */
+  .layer { position: absolute; inset: 0; }
+  .layer img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  .back { transform-origin: 50% 40%; } .mid { transform-origin: 50% 45%; } .front { transform-origin: 50% 100%; }
+  .shade { position: absolute; left: 0; right: 0; top: 0; height: 45%; background: linear-gradient(rgba(18, 10, 36, .5), transparent); }
+
+  /* ambient life after the intro: the sky drifts, the neon breathes */
+  .back img { animation: drift 46s ease-in-out infinite alternate; }
+  .mid img { animation: glow 7s ease-in-out infinite alternate; }
+  @keyframes drift { from { transform: scale(1.05) translateX(-1.1%); } to { transform: scale(1.05) translateX(1.1%); } }
+  @keyframes glow { from { filter: saturate(1) brightness(1); } to { filter: saturate(1.16) brightness(1.06); } }
+  @media (prefers-reduced-motion: reduce) { .back img, .mid img { animation: none; } }
+
+  .headline { position: absolute; top: 0; bottom: 0; pointer-events: none; }
+  .kicker { position: absolute; left: 0; width: 100%; margin: 0 0 0 -.1em; text-align: center; font-weight: 300; letter-spacing: -.01em; white-space: nowrap; }
+  .word { position: absolute; left: 0; width: 100%; margin: 0; text-align: center; font-weight: 700; letter-spacing: -.045em; line-height: 1; white-space: nowrap; }
+  .word span { display: inline-block; }
+
+  .nav { position: absolute; z-index: 5; left: 0; right: 0; top: calc(52 * var(--u)); height: calc(48 * var(--u)); padding: 0 calc(125 * var(--u));
+         display: flex; align-items: center; justify-content: space-between; font-size: calc(15 * var(--u)); }
+  .mark { font-weight: 600; font-size: calc(17 * var(--u)); letter-spacing: .28em; color: #fff; text-decoration: none; }
+  .pill { position: absolute; left: 50%; top: 0; height: 100%; transform: translateX(-50%); display: flex; align-items: center; gap: calc(6 * var(--u)); padding: calc(5 * var(--u));
+          border-radius: 999px; background: rgba(255, 255, 255, .10); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+          /* neon pink outline: a bright thin ring, a soft inner glow and a wider outer halo */
+          box-shadow: 0 0 0 1.5px #ff5fb4, inset 0 0 calc(10 * var(--u)) rgba(255, 95, 180, .35), 0 0 calc(8 * var(--u)) rgba(255, 95, 180, .85), 0 0 calc(26 * var(--u)) rgba(255, 60, 160, .5); }
+  .pill a { display: flex; align-items: center; justify-content: center; height: calc(38 * var(--u)); padding: 0 calc(22 * var(--u)); border-radius: 999px; color: rgba(255, 255, 255, .88);
+            text-decoration: none; font-weight: 400; white-space: nowrap; transition: background-color .25s; }
+  .pill a:hover { background: rgba(255, 255, 255, .14); }
+  .pill a.active { background: #fff; color: var(--ink); font-weight: 600; }
+  .right { display: flex; align-items: center; gap: calc(30 * var(--u)); }
+  .lang { display: flex; align-items: center; gap: calc(9 * var(--u)); color: rgba(255, 255, 255, .9); }
+  .lang svg { width: calc(20 * var(--u)); height: calc(20 * var(--u)); }
+  .cta { display: flex; align-items: center; height: calc(44 * var(--u)); padding: 0 calc(27 * var(--u)); border-radius: 999px; background: var(--coral); color: var(--ink);
+         font-weight: 600; text-decoration: none; transition: transform .2s, background-color .2s; }
+  .cta:hover { transform: translateY(-1px); background: #FFB3A5; }
+  .nav a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
+  .world { position: absolute; inset: 0; transform-origin: 50% 60%; }
+  .opening { position: absolute; inset: 0; z-index: 6; overflow: hidden; background: #120A24; }
+  .opening img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transform-origin: 50% 70%; }
+  .intro-signature { position: absolute; z-index: 1; top: calc(clamp(62px, 10svh, 110px) + 28px); left: 5%; width: 90%; margin: 0;
+    font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: clamp(24px, 3.2vw, 46px);
+    line-height: 1.2; letter-spacing: .28em; text-indent: .28em; text-transform: uppercase; text-align: center; color: #fff; pointer-events: none;
+    text-shadow: 0 2px 16px rgba(18, 10, 36, .7), 0 0 36px rgba(255, 95, 180, .28);
+    transform-origin: 50% 70%; opacity: 0; }
+  .intro-welcome { display: block; margin-bottom: 14px; font-size: .36em; font-weight: 300; letter-spacing: .4em; text-indent: .4em; }
+  .doors { position: absolute; inset: 0; z-index: 7; }
+  .doors i { position: absolute; top: 0; bottom: 0; width: 50%; background: #2a0f2e url(assets/curtains.webp) no-repeat; background-size: 200% 100%; }
+  .doors .l { left: 0; background-position: 0 50%; } .doors .r { right: 0; background-position: 100% 50%; }
+  .hero.done .opening, .hero.done .doors { display: none; }
+
+  .hero.intro .nav, .hero.intro .kicker, .hero.intro .word span { opacity: 0; }
+  .hero.intro .front { transform: translateY(66%); }
+
+  @media (max-width: 820px) {
+    .nav { top: 16px; height: auto; padding: 0 18px; flex-wrap: wrap; row-gap: 12px; font-size: 13px; }
+    .mark { font-size: 14px; letter-spacing: .22em; }
+    .lang svg { width: 16px; height: 16px; } .lang { gap: 6px; } .right { gap: 14px; }
+    .cta { height: 36px; padding: 0 16px; }
+    .pill { position: static; transform: none; order: 3; width: 100%; height: 40px; padding: 4px; gap: 4px; }
+    .pill a { flex: 1; height: 32px; padding: 0 10px; font-size: 12px; }
+  }
+  @media (max-width: 360px) { .pill a { font-size: 11px; padding: 0 6px; } }
+  @media (max-height: 500px) and (min-width: 561px) and (orientation: landscape) {
+    .nav { top: 12px; height: 34px; padding: 0 24px; flex-wrap: nowrap; font-size: 12px; }
+    .mark { font-size: 13px; letter-spacing: .28em; }
+    .pill { position: absolute; left: 50%; top: 0; height: 34px; transform: translateX(-50%); width: auto; order: 0; padding: 3px; }
+    .pill a { flex: none; height: 28px; padding: 0 14px; font-size: 12px; }
+    .cta { height: 32px; padding: 0 18px; } .right { gap: 18px; } .lang svg { width: 16px; height: 16px; }
+  }
+</style>
+</head>
+<body>
+<section class="hero intro" id="hero" aria-label="Coralux">
+  <div class="stage" id="stage"><div class="world" id="world">
+    <div class="layer back" id="back"><img id="imgBack" src="assets/back.webp" alt="" aria-hidden="true"><div class="shade" id="shade"></div></div>
+    <div class="headline" id="headline">
+      <p class="kicker" id="kicker" aria-hidden="true">Own The</p>
+      <h1 class="word" id="word" aria-label="Own The Midnight"></h1>
+    </div>
+    <div class="layer mid" id="mid"><img id="imgMid" src="assets/mid.webp" alt="" aria-hidden="true"></div>
+    <div class="layer front" id="front"><img id="imgFront" src="assets/front.webp" alt="" aria-hidden="true"></div>
+  </div></div>
+
+  <header class="nav" id="nav">
+    <a class="mark" href="#">CORALUX</a>
+    <nav class="pill" aria-label="Main">
+      <a class="active" href="#" aria-current="page">Home</a><a href="#">The Firm</a><a href="#">Coast Homes</a><a href="#">Talk To Us</a>
+    </nav>
+    <div class="right">
+      <span class="lang"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="8.25"/><path d="M1.75 10h16.5"/><path d="M10 1.75c-3.6 4.4-3.6 12.1 0 16.5M10 1.75c3.6 4.4 3.6 12.1 0 16.5"/></svg>Eng</span>
+      <a class="cta" href="#">Enquire</a>
+    </div>
+  </header>
+
+  <div class="opening" id="opening"><img id="imgAerial" src="assets/aerial.webp" alt="" aria-hidden="true"><p class="intro-signature" id="introSignature" aria-hidden="true"><span class="intro-welcome">Welcome to</span>Midnight</p></div>
+  <div class="doors" id="doors"><i class="l" id="doorL"></i><i class="r" id="doorR"></i></div>
+</section>
+
+<script>
+const $ = id => document.getElementById(id);
+const hero = $('hero'), stage = $('stage'), headline = $('headline'), word = $('word'), kicker = $('kicker');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const freezeAt = new URLSearchParams(location.search).has('t') ? +new URLSearchParams(location.search).get('t') : null;   // ?t=2.5 freezes the intro at 2.5 s (for review)
+const WORD = 'Midnight';
+for (const ch of WORD) { const s = document.createElement('span'); s.textContent = ch; s.setAttribute('aria-hidden', 'true'); word.append(s); }
+
+/* ---------------- layout ---------------- */
+const ratio = { w: 4, base: .8638 };
+function measureWord() {
+  const m = document.createElement('div');
+  m.style.cssText = 'position:absolute;visibility:hidden;left:0;top:0;white-space:nowrap;font:700 100px/1 Inter,sans-serif;letter-spacing:-.045em';
+  m.innerHTML = `<span style="display:inline-block">${WORD}</span><i style="display:inline-block;width:0;height:0;vertical-align:baseline"></i>`;
+  document.body.append(m);
+  ratio.w = m.firstChild.getBoundingClientRect().width / 100; ratio.base = m.lastChild.offsetTop / 100;
+  m.remove();
+}
+function layout() {
+  const vw = hero.clientWidth, vh = hero.clientHeight;
+  const small = vw <= 820 || (vh <= 500 && vw > vh);
+  const u = small ? 1 : Math.min(vw / 1440, vh / 900);
+  document.documentElement.style.setProperty('--u', u + 'px');
+
+  const sw = Math.max(vw, vh * 16 / 9), sh = sw * 9 / 16;
+  stage.style.width = sw + 'px'; stage.style.height = sh + 'px';
+  const portrait = vh > 1.2 * vw;
+  const baseY = (portrait ? .362 : .43) * sh;                          // baseline of the giant word, inside the stage
+  const baselineView = (vh - sh) / 2 + baseY;
+  const nav = $('nav'), navBottom = nav.offsetTop + nav.offsetHeight;
+
+  const fa = .625 * sw / ratio.w, fb = .92 * vw / ratio.w, fc = (baselineView - (navBottom + .035 * vh)) / .88;
+  const F = Math.max(24, Math.min(fa, fb, fc));
+  headline.style.left = (sw - vw) / 2 + 'px'; headline.style.width = vw + 'px';
+  word.style.fontSize = F + 'px'; word.style.top = (baseY - ratio.base * F) + 'px';
+  kicker.style.fontSize = .118 * F + 'px'; kicker.style.top = (baseY - .727 * F - .02 * F) + 'px';
+}
+measureWord(); layout();
+document.fonts.ready.then(() => { measureWord(); layout(); });
+new ResizeObserver(layout).observe(hero);
+
+/* ---------------- the intro: one clock, every motion a paused Web Animation ---------------- */
+const DUR = 7400, anims = [];
+const S = 2400;                                  // the layered part starts here, after the curtains and the rooftop move
+function seq(el, pts) {
+  const kf = [];
+  if (pts[0][0] > 0) kf.push({ offset: 0, ...pts[0][1], easing: 'linear' });
+  for (const [t, props, easing] of pts) kf.push({ offset: t / DUR, ...props, easing: easing || 'linear' });
+  if (pts.at(-1)[0] < DUR) kf.push({ offset: 1, ...pts.at(-1)[1] });
+  const a = el.animate(kf, { duration: DUR, fill: 'both' });
+  a.pause(); a.currentTime = 0; anims.push(a);
+}
+const ty = v => ({ transform: `translateY(${v})` });
+const EASE_TEXT = 'cubic-bezier(.2,.65,.3,1)';
+const sc = (s, y) => ({ transform: `translateY(${y}) scale(${s})` });
+// 1. the curtains part from the centre seam
+seq($('doorL'), [[20, { transform: 'translateX(0)' }, 'cubic-bezier(.1,.2,.8,1)'], [1250, { transform: 'translateX(-101%)' }]]);
+seq($('doorR'), [[20, { transform: 'translateX(0)' }, 'cubic-bezier(.4,.6,.9,1)'], [1350, { transform: 'translateX(101%)' }]]);
+// The opening wordmark is revealed behind the curtains, above the couple, on the same clock.
+seq($('introSignature'), [
+  [260, { opacity: 0, clipPath: 'inset(0 100% 0 0)', transform: 'translateY(22px) scale(.9)' }, 'cubic-bezier(.16,1,.3,1)'],
+  [1250, { opacity: 1, clipPath: 'inset(-25% -10% -25% -10%)', transform: 'translateY(0) scale(1)' }],
+  [1850, { opacity: 1, clipPath: 'inset(-25% -10% -25% -10%)', transform: 'translateY(0) scale(1)' }, 'ease-in-out'],
+  [2350, { opacity: 0, clipPath: 'inset(-25% -10% -25% -10%)', transform: 'translateY(-12px) scale(1.035)' }]
+]);
+// 2. the camera tips from the rooftop seen from above up to the coast: the aerial pushes forward and dissolves into the real scene
+seq($('imgAerial'), [[20, sc(1, '0%'), 'cubic-bezier(.4,0,.35,1)'], [2900, sc(1.55, '22%')]]);   // the push-in starts together with the curtains
+seq($('opening'), [[1500, { opacity: 1 }, 'cubic-bezier(.45,0,.55,1)'], [S + 250, { opacity: 0 }]]);
+seq($('world'), [[20, sc(1.55, '6%'), 'cubic-bezier(.3,0,.3,1)'], [S + 900, sc(1, '0%')]]);
+// 3. the layered scene
+seq($('nav'), [[S, { opacity: 0, transform: 'translateY(-6px)' }, 'ease-out'], [S + 300, { opacity: 1, transform: 'translateY(0)' }]]);
+seq(kicker, [[S, { opacity: 0, transform: 'translateY(.5em)' }, EASE_TEXT], [S + 650, { opacity: 1, transform: 'translateY(0)' }]]);
+[...word.children].forEach((s, i) => seq(s, [[S + i * 54, { opacity: 0, transform: 'translateY(.14em)' }, EASE_TEXT], [S + 700 + i * 54, { opacity: 1, transform: 'translateY(0)' }]]));
+seq($('shade'), [[S + 500, { opacity: 0 }, 'ease-in-out'], [S + 1300, { opacity: 1 }]]);
+// the back layer drifts up and then eases back to rest before the end, so cancelling the animations at the end causes no jump
+seq($('back'), [[S + 500, ty('0'), 'cubic-bezier(.45,0,.35,1)'], [S + 1900, ty('-1.5%'), 'cubic-bezier(.45,0,.55,1)'], [S + 4500, ty('0')]]);
+seq($('mid'), [[S + 500, ty('0'), 'cubic-bezier(.45,0,.3,1)'], [S + 1900, ty('-4%')], [S + 2200, ty('-4%'), 'cubic-bezier(.45,0,.55,1)'], [S + 4500, ty('0')]]);
+seq(headline, [[S + 600, ty('6%'), 'cubic-bezier(.3,0,.4,1)'], [S + 2400, ty('0')]]);
+// the front layer only ever moves down or to rest, so its bottom edge never lifts off the frame
+seq($('front'), [[S + 950, ty('66%'), 'cubic-bezier(.2,.5,.2,1)'], [S + 3900, ty('0')]]);
+
+function finish() { anims.forEach(a => a.cancel()); hero.classList.remove('intro'); hero.classList.add('done'); }
+let t0 = 0;
+function tick(now) {
+  const e = Math.min(now - t0, DUR);
+  anims.forEach(a => { a.currentTime = e; });
+  if (e >= DUR) finish(); else requestAnimationFrame(tick);
+}
+function start() {
+  if (t0) return;
+  if (reduce) { finish(); t0 = 1; return; }
+  if (freezeAt !== null) { anims.forEach(a => { a.currentTime = freezeAt * 1000; }); t0 = 1; return; }
+  t0 = performance.now(); requestAnimationFrame(tick);
+}
+const loaded = el => new Promise(r => { if (el.complete && el.naturalWidth) r(); else { el.addEventListener('load', r, { once: true }); el.addEventListener('error', r, { once: true }); } });
+Promise.all([
+  ...['imgBack', 'imgMid', 'imgFront', 'imgAerial'].map(id => loaded($(id))),
+  document.fonts.load('600 46px Inter').catch(() => [])
+]).then(() => setTimeout(start, 120));
+setTimeout(start, 4000);                                             // failsafe
+</script>
+</body>
+</html>

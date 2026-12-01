@@ -1,0 +1,39 @@
+[
+  {
+    "file": "public/media/verdant.png",
+    "url": "https://media.prettysites.io/products/orva/v1/verdant.png",
+    "bytes": 2095572,
+    "sha256": "cd04b538ac86f9a6da4e30a0bca3f16a4297cdeda27c475f8cbee873a0e599ac"
+  },
+  {
+    "file": "public/media/violet.png",
+    "url": "https://media.prettysites.io/products/orva/v1/violet.png",
+    "bytes": 2126782,
+    "sha256": "dbc68fed187226f0908752c39fdb60979ee7a59783341ad0686829398147be70"
+  },
+  {
+    "file": "public/media/crimson.png",
+    "url": "https://media.prettysites.io/products/orva/v1/crimson.png",
+    "bytes": 2057919,
+    "sha256": "fbcc550c884c77f91100b867cda1941734c8403b19fd548e55d592fd8ff89342"
+  },
+  {
+    "file": "public/media/solar.png",
+    "url": "https://media.prettysites.io/products/orva/v1/solar.png",
+    "bytes": 2016927,
+    "sha256": "2ca36e686a3c9cf9b388ef83f571f111fe02e7f6f3858acaf6aa6023054f93c7"
+  },
+  {
+    "file": "public/media/lunar.png",
+    "url": "https://media.prettysites.io/products/orva/v1/lunar.png",
+    "bytes": 2168687,
+    "sha256": "6953517ce7a8627fe32885f1236b68b313c4b7f063d12617c6558562c9154cf2"
+  },
+  {
+    "file": "public/media/azure.png",
+    "url": "https://media.prettysites.io/products/orva/v1/azure.png",
+    "bytes": 2317353,
+    "sha256": "8c32a74d3a296c5f24109815f17ef66582d2b93f8ddb52eb75bae6fc2042e11e"
+  }
+]
+

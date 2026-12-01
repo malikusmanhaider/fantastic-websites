@@ -1,0 +1,33 @@
+[
+  {
+    "file": "public/images/auren-operating-room.png",
+    "url": "https://media.prettysites.io/products/auren/v1/images/auren-operating-room.png",
+    "bytes": 1795955,
+    "sha256": "e652d104760b2a14d7940f22abef58d45aa6462f8869a0c4e45b0faad9565963"
+  },
+  {
+    "file": "public/images/auren-surgeon-clean-v5.png",
+    "url": "https://media.prettysites.io/products/auren/v1/images/auren-surgeon-clean-v5.png",
+    "bytes": 2093109,
+    "sha256": "a29868e4a4c641ab9cf1d7c139e4cd74e6f27e70887ceb2c1e5e28ee30b6aea9"
+  },
+  {
+    "file": "public/images/auren-armor-clean-v5.png",
+    "url": "https://media.prettysites.io/products/auren/v1/images/auren-armor-clean-v5.png",
+    "bytes": 2186236,
+    "sha256": "03640a71d02d5b4f386cb93ff4e00e78ebaed514438bfe462f2c16799b40b3f6"
+  },
+  {
+    "file": "public/fonts/orbitron-latin.woff2",
+    "url": "https://media.prettysites.io/products/auren/v1/fonts/orbitron-latin.woff2",
+    "bytes": 6528,
+    "sha256": "ee6acc5ad5349018f9ca71fab8118144160e110838931874150a1ac3f97db38d"
+  },
+  {
+    "file": "public/fonts/manrope-latin.woff2",
+    "url": "https://media.prettysites.io/products/auren/v1/fonts/manrope-latin.woff2",
+    "bytes": 24836,
+    "sha256": "a30ddcd349703aff7464c34bef3fffdff405ee50c113440d7c8693c02d210972"
+  }
+]
+

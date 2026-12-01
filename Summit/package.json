@@ -1,0 +1,11 @@
+{
+  "name": "summit-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assets": "node download-assets.mjs",
+    "dev": "npx --yes http-server@14.1.1 . -p 5173 -c-1",
+    "build": "node build.mjs"
+  }
+}

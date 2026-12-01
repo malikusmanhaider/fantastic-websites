@@ -1,0 +1,87 @@
+[
+  {
+    "file": "assets/fonts/merriweather-latin.woff2",
+    "url": "https://media.prettysites.io/products/snow-bandits/v1/assets/fonts/merriweather-latin.woff2",
+    "bytes": 368920,
+    "sha256": "e37716cc58c779ac4ed74fe7587fed534a579736bbc3836a331a5c34ad0eb9ca"
+  },
+  {
+    "file": "assets/fonts/montserrat-latin.woff2",
+    "url": "https://media.prettysites.io/products/snow-bandits/v1/assets/fonts/montserrat-latin.woff2",
+    "bytes": 37956,
+    "sha256": "06b16db7a969135d48d38c49183be7fb88d4452e2a3011957c7851941f4e4879"
+  },
+  {
+    "file": "assets/fonts/playwrite-us-trad.woff2",
+    "url": "https://media.prettysites.io/products/snow-bandits/v1/assets/fonts/playwrite-us-trad.woff2",
+    "bytes": 71680,
+    "sha256": "90d6622b3f58c7e1dcff153c05d5b8ae79050d3b46a680d2a18dccdf2f692daf"
+  },
+  {
+    "file": "assets/img/band-1280.webp",
+    "url": "https://media.prettysites.io/products/snow-bandits/v1/assets/img/band-1280.webp",
+    "bytes": 69880,
+    "sha256": "299384f62bc0a1b200f3f0149eb4b644921eb13c58aed4b663ef5bcca4e24bc4"
+  },
+  {
+    "file": "assets/img/band-1600.webp",
+    "url": "https://media.prettysites.io/products/snow-bandits/v1/assets/img/band-1600.webp",
+    "bytes": 111384,
+    "sha256": "3a2d72ad4c04c1905765c148d3a5ff60ee21b3fec84580c36d8e7e7d5907fc8c"
+  },
+  {
+    "file": "assets/img/band-1920.webp",
+    "url": "https://media.prettysites.io/products/snow-bandits/v1/assets/img/band-1920.webp",
+    "bytes": 167066,
+    "sha256": "cc7fad4edd0f90b8642d540603c7b985a9e745ec70bdc96a00e539160b6fca04"
+  },
+  {
+    "file": "assets/img/band-2496.webp",
+    "url": "https://media.prettysites.io/products/snow-bandits/v1/assets/img/band-2496.webp",
+    "bytes": 283924,
+    "sha256": "c18f8231adcf31ec238cb35a68288e99cf626338beca719d5e51815755463df1"
+  },
+  {
+    "file": "assets/img/crew.webp",
+    "url": "https://media.prettysites.io/products/snow-bandits/v1/assets/img/crew.webp",
+    "bytes": 566922,
+    "sha256": "c7a39b3b88c277980c5457ba0d752eae6e417430906a92140bb8cae60a674419"
+  },
+  {
+    "file": "assets/img/day-1280.webp",
+    "url": "https://media.prettysites.io/products/snow-bandits/v1/assets/img/day-1280.webp",
+    "bytes": 336014,
+    "sha256": "af586f542ba470aa5d7ea603e000318fa96699c5ef471a4219046fe2b9d188ca"
+  },
+  {
+    "file": "assets/img/day-1536.webp",
+    "url": "https://media.prettysites.io/products/snow-bandits/v1/assets/img/day-1536.webp",
+    "bytes": 455986,
+    "sha256": "2f4566e2f989680361ae6184589d350e5050e2816382078ebf96fe4efef6078c"
+  },
+  {
+    "file": "assets/img/facade-1280.webp",
+    "url": "https://media.prettysites.io/products/snow-bandits/v1/assets/img/facade-1280.webp",
+    "bytes": 155116,
+    "sha256": "752e4de328a14cd726365493086b08517a2b6d30ccc033ccb5fa452310ec912c"
+  },
+  {
+    "file": "assets/img/facade-1536.webp",
+    "url": "https://media.prettysites.io/products/snow-bandits/v1/assets/img/facade-1536.webp",
+    "bytes": 215056,
+    "sha256": "30ec22415b1e7183fb0ffb00fe7459c24d10bbbb80aff48f38e373f206e91426"
+  },
+  {
+    "file": "assets/img/night-1280.webp",
+    "url": "https://media.prettysites.io/products/snow-bandits/v1/assets/img/night-1280.webp",
+    "bytes": 398316,
+    "sha256": "d198166ec3035493b4bfc04dc0e3659e58a3537c3c2995b9ec5466aad4d32001"
+  },
+  {
+    "file": "assets/img/night-1536.webp",
+    "url": "https://media.prettysites.io/products/snow-bandits/v1/assets/img/night-1536.webp",
+    "bytes": 536502,
+    "sha256": "45ea2f3192112e97a1cc7212590e7cb190464dbce580ed5facc6be71d6071dd3"
+  }
+]
+
