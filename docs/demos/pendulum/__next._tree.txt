@@ -1,0 +1,5 @@
+:HL["/fantastic-websites/demos/pendulum/_next/static/chunks/10d0o_hj1gjfl.css","style"]
+:HL["/fantastic-websites/demos/pendulum/_next/static/media/c6a5c2fdc12da45c-s.p.17-aodiw50953.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fantastic-websites/demos/pendulum/_next/static/chunks/06tl_gifuxxws.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"fDb20YMwqBRUXVrSP8Rkb","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -6,3 +6,4 @@ echo Keep this window open while using the website. Close it to stop the server.
 echo.
 node serve.mjs
 pause
+
