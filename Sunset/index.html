@@ -141,9 +141,9 @@ const ty = v => ({ transform: `translateY(${v})` });
 const sc = (s, y) => ({ transform: `translateY(${y}) scale(${s})` });
 const EASE_TEXT = 'cubic-bezier(.2,.65,.3,1)';
 
-// 1. Curtains part from the centre
-seq($('doorL'), [[20, { transform: 'translateX(0)' }, 'cubic-bezier(.1,.2,.8,1)'], [1250, { transform: 'translateX(-101%)' }]]);
-seq($('doorR'), [[20, { transform: 'translateX(0)' }, 'cubic-bezier(.4,.6,.9,1)'], [1350, { transform: 'translateX(101%)' }]]);
+// 1. Curtains part from the centre (2x faster)
+seq($('doorL'), [[20, { transform: 'translateX(0)' }, 'cubic-bezier(.16,1,.3,1)'], [625, { transform: 'translateX(-101%)' }]]);
+seq($('doorR'), [[20, { transform: 'translateX(0)' }, 'cubic-bezier(.22,1,.36,1)'], [675, { transform: 'translateX(101%)' }]]);
 
 // 2. "WELCOME TO SUNSET" appears behind the curtains
 seq($('introSignature'), [
@@ -190,3 +190,4 @@ setTimeout(start, 4000);
 </script>
 </body>
 </html>
+
