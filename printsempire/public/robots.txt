@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://printsempire.com/sitemap.xml

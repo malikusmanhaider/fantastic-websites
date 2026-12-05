@@ -4,6 +4,10 @@ node_modules/
 */.next/
 out/
 */out/
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.local.example
 .DS_Store
 Thumbs.db
 *.log

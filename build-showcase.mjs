@@ -17,6 +17,7 @@ const PROJECTS = [
   { folder: 'MareResidences', slug: 'mare-residences' },
   { folder: 'NovaUnderground', slug: 'nova-underground' },
   { folder: 'ORVA', slug: 'orva' },
+  { folder: 'printsempire', slug: 'printsempire' },
   { folder: 'SnowBandits', slug: 'snow-bandits' },
   { folder: 'Summit', slug: 'summit' },
   { folder: 'Sunset', slug: 'sunset' },
@@ -29,6 +30,8 @@ function getDistDir(projectDir) {
   if (fs.existsSync(path.join(clientDist, 'index.html'))) return clientDist;
   const dist = path.join(projectDir, 'dist');
   if (fs.existsSync(path.join(dist, 'index.html'))) return dist;
+  const out = path.join(projectDir, 'out');
+  if (fs.existsSync(path.join(out, 'index.html'))) return out;
   throw new Error(`No built dist found in ${projectDir}`);
 }
 

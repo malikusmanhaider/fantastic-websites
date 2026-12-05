@@ -1,0 +1,7 @@
+:HL["/fantastic-websites/demos/printsempire/_next/static/chunks/1pdesjodxe77h.css","style"]
+:HL["/fantastic-websites/demos/printsempire/_next/static/media/6873f4f49904bdbd-s.p.2adce56gso3ku.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fantastic-websites/demos/printsempire/_next/static/media/bc8ed407dc77c57a-s.p.1hey5yyym6mz_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"dpi-print-size-calculator","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"tools","h":96,"c":"$Q2"}]]
+0:{"b":"WtehRoGipTd4mQaHR7u_n","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
